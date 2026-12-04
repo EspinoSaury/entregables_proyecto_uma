@@ -1,0 +1,10 @@
+{
+ "prueba_fotos": 73751,
+ "prevalencia_pct": 15.1,
+ "AUC": 0.884,
+ "AUC_entre_quienes_tienen_empleo_formal": 0.606,
+ "mora_con_empleo_pct": 4.5,
+ "mora_sin_empleo_pct": 75.2,
+ "alertas_por_mora_encontrada_modelo": 2.19,
+ "alertas_por_mora_encontrada_azar": 6.61
+}

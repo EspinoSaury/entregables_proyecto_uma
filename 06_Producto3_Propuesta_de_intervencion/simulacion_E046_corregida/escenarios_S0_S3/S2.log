@@ -1,0 +1,81 @@
+Créditos activos: 42,986 | universo SI (antes de may-2021): 21,228 | saldo $9.45 mil millones
+Liquidados por la regla de 2.7 veces: 0 (máximo en la base: 2.25 veces)
+unidad_actual
+Pesos (convertido de VSM, pago fijo)    11578
+Pesos (mensualidad creciente)            8939
+VSM (se actualiza con UMI)                711
+Sin empleo formal: 31.9% | vulnerables: 47.1% | cartera vencida hoy: 21.3%
+Una corrida: 0.8 s
+Filas simuladas: 318420
+
+=== Escenario Estable ===
+                                          PTI inicial mediano %  Pago > 25% del ingreso %  Liquidan en plazo %  Cartera vencida 2030 %  VP cobranza (mdp)  Quita (mdp)  Saldo liberado al final (mdp)  ΔVPN vs actual (mdp)  Costo por crédito ($)
+alternativa                                                                                                                                                                                                                                       
+A0 Situación actual                                        13.1                      12.2                 60.4                    28.2            10150.6          0.0                        20405.0                   0.0                   -0.0
+A1 Pesos al 4%                                              8.6                       8.1                 81.5                    22.0             7076.8          0.0                          104.5               -3073.8               144797.8
+A2 Tasa por ingreso + plazo + pago ≤ 25%                   11.0                       0.0                 86.9                    23.0            11089.7          0.0                         1094.8                 939.1               -44239.3
+A3 Focalizada                                              11.0                       0.0                 87.2                     8.9            10145.5        334.7                          444.2                  -5.1                  241.2
+A4 Recomendación individual                                11.3                       0.0                 84.8                    15.2            10410.2        329.4                         1124.2                 259.6               -12231.0
+
+=== Escenario Base ===
+                                          PTI inicial mediano %  Pago > 25% del ingreso %  Liquidan en plazo %  Cartera vencida 2030 %  VP cobranza (mdp)  Quita (mdp)  Saldo liberado al final (mdp)  ΔVPN vs actual (mdp)  Costo por crédito ($)
+alternativa                                                                                                                                                                                                                                       
+A0 Situación actual                                        13.1                      12.0                 60.5                    28.0             9837.9          0.0                        20354.9                   0.0                   -0.0
+A1 Pesos al 4%                                              8.6                       8.0                 81.7                    21.9             6855.6          0.0                          101.5               -2982.3               140488.7
+A2 Tasa por ingreso + plazo + pago ≤ 25%                   10.9                       0.0                 88.2                    22.9            10686.0          0.0                          857.7                 848.2               -39954.5
+A3 Focalizada                                              10.9                       0.0                 88.3                     8.8             9782.5        292.2                          338.6                 -55.4                 2609.0
+A4 Recomendación individual                                11.3                       0.0                 85.9                    15.1            10052.6        288.6                         1027.1                 214.8               -10118.1
+
+=== Escenario Estrés inflacionario ===
+                                          PTI inicial mediano %  Pago > 25% del ingreso %  Liquidan en plazo %  Cartera vencida 2030 %  VP cobranza (mdp)  Quita (mdp)  Saldo liberado al final (mdp)  ΔVPN vs actual (mdp)  Costo por crédito ($)
+alternativa                                                                                                                                                                                                                                       
+A0 Situación actual                                        13.0                      11.7                 60.6                    27.7             8503.6          0.0                        20273.4                   0.0                   -0.0
+A1 Pesos al 4%                                              8.5                       7.8                 82.2                    21.6             5913.8          0.0                           96.1               -2589.8               121999.9
+A2 Tasa por ingreso + plazo + pago ≤ 25%                   10.8                       0.0                 90.0                    22.6             8929.2          0.0                          515.8                 425.6               -20048.1
+A3 Focalizada                                              10.8                       0.0                 89.8                     8.7             8137.4        216.3                          196.9                -366.2                17250.1
+A4 Recomendación individual                                12.2                       0.0                 88.9                    14.9             8445.4        214.7                          906.2                 -58.2                 2741.1
+Opción elegida por la recomendación individual:
+                                          créditos   pct
+opcion_elegida                                          
+A3 Focalizada                                 9900  46.6
+A2 Tasa por ingreso + plazo + pago ≤ 25%      9489  44.7
+A0 Situación actual                           1563   7.4
+A1 Pesos al 4%                                 276   1.3
+
+Opción elegida según situación laboral (%):
+opcion_elegida           A0 Situación actual  A1 Pesos al 4%  A2 Tasa por ingreso + plazo + pago ≤ 25%  A3 Focalizada
+sin_empleo                                                                                                           
+Con empleo formal (ROA)                  9.1             0.8                                      50.1           40.0
+Sin empleo formal                        3.6             2.4                                      33.3           60.8
+alternativa        A0 Situación actual  A1 Pesos al 4%  A2 Tasa por ingreso + plazo + pago ≤ 25%  A3 Focalizada  A4 Recomendación individual
+grupo                                                                                                                                       
+60 años o más                     32.0            34.8                                      34.0           13.1                         20.7
+Ingreso ≤ 2.6 UMA                 34.6            32.3                                      27.7           10.9                         15.0
+Resto                             17.1            14.3                                      15.7            5.2                         12.0
+Sin empleo formal                 44.0            28.4                                      30.0           13.0                         18.2
+
+(valores: % en cartera vencida en 2030)
+
+PTI inicial mediano por sexo (%):
+alternativa  A0 Situación actual  A1 Pesos al 4%  A2 Tasa por ingreso + plazo + pago ≤ 25%  A3 Focalizada  A4 Recomendación individual
+sexo                                                                                                                                  
+Hombre                      13.1             8.6                                      11.0           11.0                         11.3
+Mujer                       13.1             8.6                                      10.9           10.9                         11.3
+                                                              venc_vivos_2026 venc_vivos_2027 venc_vivos_2028 venc_vivos_2029 venc_vivos_2030
+escenario            alternativa                                                                                                             
+Estable              A0 Situación actual                            27.442699       29.016614        30.04252       30.501796        30.72147
+                     A1 Pesos al 4%                                 16.892783       19.026945       20.667267       21.818442       22.649738
+                     A2 Tasa por ingreso + plazo + pago ≤ 25%       17.250801       19.186923       20.896929       21.980403        22.95553
+                     A3 Focalizada                                        0.0        5.619936        6.783493        7.862257        8.884492
+                     A4 Recomendación individual                    17.250801       19.186923       20.896929       21.980403        22.95553
+Base                 A0 Situación actual                            27.418972       28.984394       29.970674       30.402035       30.516215
+                     A1 Pesos al 4%                                 16.855097       18.989194       20.619876       21.705908       22.486067
+                     A2 Tasa por ingreso + plazo + pago ≤ 25%       17.217826       19.153948        20.84511       21.905031       22.870737
+                     A3 Focalizada                                        0.0        5.610514        6.755229        7.857547        8.842095
+                     A4 Recomendación individual                    17.217826       19.153948        20.84511       21.905031       22.870737
+Estrés inflacionario A0 Situación actual                            27.376263       28.907563       29.825505       30.167124       30.209403
+                     A1 Pesos al 4%                                 16.817411       18.937285       20.510876       21.525456         22.2303
+                     A2 Tasa por ingreso + plazo + pago ≤ 25%       17.166007       19.092708       20.732052       21.754287       22.635199
+                     A3 Focalizada                                        0.0        5.591671        6.703411        7.801018        8.743169
+                     A4 Recomendación individual                    17.166007       19.092708       20.732052       21.754287       22.635199
+Guardado: p3_infonavit_resultados.csv, p3_infonavit_impacto_grupo.csv, p3_infonavit_simulacion_base.csv

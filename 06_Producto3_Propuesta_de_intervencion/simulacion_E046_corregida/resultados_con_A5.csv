@@ -1,0 +1,19 @@
+escenario,alternativa,pti,mas25,liquida,vencida,vp,quita,liberado,dvpn
+Base,A0 Situación actual,12.9,14.4,60.1,27.0,10375.4,0.0,20772.8,0.0
+Base,A1 Pesos al 4%,8.8,10.5,77.2,20.6,7269.7,0.0,112.8,-3105.7
+Base,A2 Tasa por ingreso + plazo + pago ≤ 25%,11.1,0.0,84.3,21.8,11142.3,0.0,2032.3,766.9
+Base,A3 Focalizada,11.1,0.0,84.9,17.6,10170.1,382.4,684.2,-205.3
+Base,A4 Recomendación individual,11.3,0.0,81.0,19.7,10450.1,365.7,1863.5,74.8
+Base,"A5 La regla decide, el modelo prioriza",11.1,0.0,84.5,19.3,10396.8,382.4,714.6,21.4
+Estable,A0 Situación actual,13.0,14.6,60.1,27.3,10693.3,0.0,20825.6,0.0
+Estable,A1 Pesos al 4%,8.8,10.7,76.7,20.8,7499.6,0.0,118.3,-3193.7
+Estable,A2 Tasa por ingreso + plazo + pago ≤ 25%,11.1,0.0,82.0,22.0,11533.5,0.0,2475.1,840.1
+Estable,A3 Focalizada,11.1,0.0,82.6,17.8,10529.5,438.2,877.3,-163.8
+Estable,A4 Recomendación individual,11.4,0.0,79.0,19.9,10801.0,416.6,2045.9,107.7
+Estable,"A5 La regla decide, el modelo prioriza",11.1,0.0,82.3,19.5,10755.5,438.2,906.9,62.2
+Estrés inflacionario,A0 Situación actual,12.8,14.1,60.3,26.4,9019.7,0.0,20678.9,0.0
+Estrés inflacionario,A1 Pesos al 4%,8.7,10.3,78.2,20.2,6290.7,0.0,104.2,-2728.9
+Estrés inflacionario,A2 Tasa por ingreso + plazo + pago ≤ 25%,11.0,0.0,87.8,21.4,9352.6,0.0,1330.4,332.9
+Estrés inflacionario,A3 Focalizada,11.0,0.0,88.3,17.3,8459.6,280.8,399.7,-560.0
+Estrés inflacionario,A4 Recomendación individual,12.2,0.0,85.2,19.7,8797.4,271.8,1630.9,-222.3
+Estrés inflacionario,"A5 La regla decide, el modelo prioriza",11.0,0.0,88.0,19.0,8680.7,280.8,425.5,-339.0

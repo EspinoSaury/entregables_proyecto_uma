@@ -1,0 +1,67 @@
+{
+ "D_guardia_v1_20_identidades": {
+  "escenario": "guardia v1, legítimo anónimo",
+  "peticiones_atacante": 7998,
+  "rechazadas_atacante": 7908,
+  "legitimo_total": 95,
+  "legitimo_exitosas": 6,
+  "legitimo_lat_mediana_s": 0.05,
+  "eventos": {
+   "rechazo_saturacion": 486,
+   "rechazo_tasa": 7511
+  }
+ },
+ "E_guardia_v2_legitimo_anonimo": {
+  "escenario": "guardia v2, legítimo anónimo",
+  "peticiones_atacante": 11354,
+  "rechazadas_atacante": 11255,
+  "legitimo_total": 99,
+  "legitimo_exitosas": 0,
+  "legitimo_lat_mediana_s": 0.03,
+  "eventos": {
+   "rechazo_saturacion": 76,
+   "rechazo_global": 11278,
+   "ALERTA_ataque_distribuido": 1
+  }
+ },
+ "F_guardia_v2_legitimo_autenticado": {
+  "escenario": "guardia v2, legítimo autenticado",
+  "peticiones_atacante": 7714,
+  "rechazadas_atacante": 7660,
+  "legitimo_total": 93,
+  "legitimo_exitosas": 34,
+  "legitimo_lat_mediana_s": 0.07,
+  "eventos": {
+   "rechazo_saturacion": 177,
+   "rechazo_global": 7542,
+   "ALERTA_ataque_distribuido": 1
+  }
+ },
+ "G_guardia_v3_legitimo_anonimo": {
+  "escenario": "guardia v3, legítimo anónimo",
+  "peticiones_atacante": 6431,
+  "rechazadas_atacante": 6376,
+  "legitimo_total": 89,
+  "legitimo_exitosas": 46,
+  "legitimo_lat_mediana_s": 1.59,
+  "eventos": {
+   "ALERTA_ataque_distribuido": 1,
+   "rechazo_global": 6265,
+   "rechazo_saturacion": 154
+  }
+ },
+ "H_guardia_v3_legitimo_autenticado": {
+  "escenario": "guardia v3, legítimo autenticado",
+  "peticiones_atacante": 6940,
+  "rechazadas_atacante": 6881,
+  "legitimo_total": 88,
+  "legitimo_exitosas": 50,
+  "legitimo_lat_mediana_s": 1.74,
+  "eventos": {
+   "ALERTA_ataque_distribuido": 1,
+   "rechazo_global": 6752,
+   "rechazo_saturacion": 167
+  }
+ },
+ "_nota": "Corrida del 2 dic 2026, servidor local, 20 atacantes con identidades distintas y 20 usuarios legítimos (1 mensaje cada 8 s), 40 s por escenario. D, E y F en una corrida; G y H (guardia v3 con plaza reservada) en una segunda corrida tras agregar la plaza de concurrencia reservada para bajo volumen."
+}

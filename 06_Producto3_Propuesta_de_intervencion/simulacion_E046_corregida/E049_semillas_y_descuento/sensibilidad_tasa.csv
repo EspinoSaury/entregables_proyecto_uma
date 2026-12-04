@@ -1,0 +1,73 @@
+escenario,politica,vencida,dvpn,tasa_real
+Base,A0 Sin cambios,26.97,0.0,0.03
+Base,A1 Pesos al 4%,20.6,-3390.15,0.03
+Base,A2 Tasa por ingreso,21.8,1186.08,0.03
+Base,A3 Para todos,17.63,200.98,0.03
+Base,A4 Motor individual,19.68,441.02,0.03
+Base,Solo la regla,19.34,425.74,0.03
+Base,Solo el modelo,18.98,390.47,0.03
+Base,A5 Propuesta,18.79,375.59,0.03
+Estable,A0 Sin cambios,27.28,0.0,0.03
+Estable,A1 Pesos al 4%,20.84,-3495.78,0.03
+Estable,A2 Tasa por ingreso,21.99,1287.4,0.03
+Estable,A3 Para todos,17.78,270.34,0.03
+Estable,A4 Motor individual,19.88,497.48,0.03
+Estable,Solo la regla,19.49,491.94,0.03
+Estable,Solo el modelo,19.12,458.21,0.03
+Estable,A5 Propuesta,18.92,443.5,0.03
+Estrés inflacionario,A0 Sin cambios,26.43,0.0,0.03
+Estrés inflacionario,A1 Pesos al 4%,20.17,-2943.45,0.03
+Estrés inflacionario,A2 Tasa por ingreso,21.36,614.29,0.03
+Estrés inflacionario,A3 Para todos,17.32,-298.09,0.03
+Estrés inflacionario,A4 Motor individual,19.36,-1.66,0.03
+Estrés inflacionario,Solo la regla,19.01,-71.29,0.03
+Estrés inflacionario,Solo el modelo,18.63,-107.78,0.03
+Estrés inflacionario,A5 Propuesta,18.46,-123.18,0.03
+Base,A0 Sin cambios,26.97,0.0,0.06
+Base,A1 Pesos al 4%,20.6,-2866.21,0.06
+Base,A2 Tasa por ingreso,21.8,444.6,0.06
+Base,A3 Para todos,17.63,-505.61,0.06
+Base,A4 Motor individual,19.74,-194.12,0.06
+Base,Solo la regla,19.34,-282.2,0.06
+Base,Solo el modelo,18.98,-316.88,0.06
+Base,A5 Propuesta,18.79,-332.33,0.06
+Estable,A0 Sin cambios,27.28,0.0,0.06
+Estable,A1 Pesos al 4%,20.84,-2940.33,0.06
+Estable,A2 Tasa por ingreso,21.99,497.06,0.06
+Estable,A3 Para todos,17.78,-483.66,0.06
+Estable,A4 Motor individual,19.89,-179.56,0.06
+Estable,Solo la regla,19.49,-259.46,0.06
+Estable,Solo el modelo,19.12,-293.55,0.06
+Estable,A5 Propuesta,18.92,-309.06,0.06
+Estrés inflacionario,A0 Sin cambios,26.43,0.0,0.06
+Estrés inflacionario,A1 Pesos al 4%,20.17,-2545.42,0.06
+Estrés inflacionario,A2 Tasa por ingreso,21.36,114.6,0.06
+Estrés inflacionario,A3 Para todos,17.32,-754.67,0.06
+Estrés inflacionario,A4 Motor individual,19.8,-336.66,0.06
+Estrés inflacionario,Solo la regla,19.01,-541.45,0.06
+Estrés inflacionario,Solo el modelo,18.63,-575.03,0.06
+Estrés inflacionario,A5 Propuesta,18.46,-590.18,0.06
+Base,A0 Sin cambios,26.97,0.0,0.04
+Base,A1 Pesos al 4%,20.6,-3105.7,0.04
+Base,A2 Tasa por ingreso,21.8,766.92,0.04
+Base,A3 Para todos,17.63,-205.29,0.04
+Base,A4 Motor individual,19.73,74.78,0.04
+Base,Solo la regla,19.34,21.4,0.04
+Base,Solo el modelo,18.98,-14.03,0.04
+Base,A5 Propuesta,18.79,-29.36,0.04
+Estable,A0 Sin cambios,27.28,0.0,0.04
+Estable,A1 Pesos al 4%,20.84,-3193.74,0.04
+Estable,A2 Tasa por ingreso,21.99,840.15,0.04
+Estable,A3 Para todos,17.78,-163.77,0.04
+Estable,A4 Motor individual,19.91,107.69,0.04
+Estable,Solo la regla,19.49,62.21,0.04
+Estable,Solo el modelo,19.12,27.75,0.04
+Estable,A5 Propuesta,18.92,12.44,0.04
+Estrés inflacionario,A0 Sin cambios,26.43,0.0,0.04
+Estrés inflacionario,A1 Pesos al 4%,20.17,-2728.94,0.04
+Estrés inflacionario,A2 Tasa por ingreso,21.36,332.9,0.04
+Estrés inflacionario,A3 Para todos,17.32,-560.03,0.04
+Estrés inflacionario,A4 Motor individual,19.72,-222.26,0.04
+Estrés inflacionario,Solo la regla,19.01,-338.98,0.04
+Estrés inflacionario,Solo el modelo,18.63,-374.18,0.04
+Estrés inflacionario,A5 Propuesta,18.46,-389.53,0.04

@@ -1,0 +1,56 @@
+{
+ "W0_sin_nginx_guardia_v3": {
+  "escenario": "sin nginx, guardia v3",
+  "peticiones_atacante": 6347,
+  "atacante_bloqueado_pct": 99.1,
+  "atacante_llegó_a_la_guardia": null,
+  "legitimo_total": 91,
+  "legitimo_exitosas": 42,
+  "legitimo_pct": 46.2,
+  "legitimo_lat_mediana_s": 2.47,
+  "eventos_guardia": {
+   "ALERTA_ataque_distribuido": 1,
+   "rechazo_global": 6180,
+   "rechazo_tasa": 1,
+   "rechazo_saturacion": 157
+  }
+ },
+ "W1_nginx_guardia_v1": {
+  "escenario": "nginx + guardia v1",
+  "peticiones_atacante": 45454,
+  "atacante_bloqueado_pct": 99.9,
+  "atacante_llegó_a_la_guardia": null,
+  "legitimo_total": 99,
+  "legitimo_exitosas": 5,
+  "legitimo_pct": 5.1,
+  "legitimo_lat_mediana_s": 3.24,
+  "eventos_guardia": {
+   "rechazo_tasa": 994,
+   "rechazo_saturacion": 514
+  }
+ },
+ "W2_nginx_guardia_v3": {
+  "escenario": "nginx + guardia v3",
+  "peticiones_atacante": 39216,
+  "atacante_bloqueado_pct": 99.9,
+  "atacante_llegó_a_la_guardia": null,
+  "legitimo_total": 88,
+  "legitimo_exitosas": 31,
+  "legitimo_pct": 35.2,
+  "legitimo_lat_mediana_s": 3.45,
+  "eventos_guardia": {
+   "ALERTA_ataque_distribuido": 1,
+   "rechazo_global": 1426,
+   "rechazo_tasa": 15,
+   "rechazo_saturacion": 157
+  }
+ },
+ "_config": {
+  "limite_nginx_por_ip": "2r/s",
+  "burst": 4,
+  "conexiones_por_ip": 4,
+  "atacantes": 20,
+  "legitimos": 20,
+  "seg": 40
+ }
+}

@@ -1,0 +1,13 @@
+semilla,modelo,AUC,dif_AUC,IC95_inf,IC95_sup,corr_brecha_antiguedad
+s42,A oficial,0.8845,0.0,0.0,0.0,0.973
+s42,A + brecha de origen,0.8852,0.0007,-0.0002,0.0015,0.973
+s42,A + brecha acumulada,0.8845,0.0,-0.0,0.0001,0.973
+s42,A con brecha acumulada en lugar de antigüedad,0.8845,-0.0,-0.0,0.0,0.973
+s1,A oficial,0.8802,0.0,0.0,0.0,0.973
+s1,A + brecha de origen,0.8802,0.0,-0.0,0.0,0.973
+s1,A + brecha acumulada,0.8787,-0.0015,-0.0021,-0.0009,0.973
+s1,A con brecha acumulada en lugar de antigüedad,0.8796,-0.0006,-0.0009,-0.0003,0.973
+s2,A oficial,0.8837,0.0,0.0,0.0,0.973
+s2,A + brecha de origen,0.8834,-0.0003,-0.0005,-0.0001,0.973
+s2,A + brecha acumulada,0.8831,-0.0007,-0.0011,-0.0002,0.973
+s2,A con brecha acumulada en lugar de antigüedad,0.8833,-0.0004,-0.0007,-0.0001,0.973

@@ -1,0 +1,99 @@
+﻿archivo,variable,grupo,tipo,unidad,descripcion
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,id_credito,Identificación,texto,—,Identificador del crédito (INF-CDMX-#####)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,anio_originacion,Originación,entero,año,Año de otorgamiento (2017-2025)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,mes_originacion,Originación,entero,mes,Mes de otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,fecha_originacion,Originación,fecha,—,Fecha de otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,alcaldia,Originación,categoría,—,Alcaldía de la vivienda (16 de la CDMX)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,cve_alcaldia,Originación,entero,—,Clave INEGI de la alcaldía
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,modalidad,Originación,categoría,—,Vivienda nueva o usada (SNIIV)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,tipo_financiamiento_sniiv,Originación,categoría,—,Tipo de financiamiento según el SNIIV
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,producto,Originación,categoría,—,"Producto Infonavit (Tradicional, Cofinavit, Unamos Créditos…)"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,esquema_credito,Originación,categoría,—,"Esquema de cobro: VSM (UMI), pesos (NECP), etc."
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,denominacion_origen,Originación,categoría,—,Unidad en que se otorgó: VSM o pesos
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,unidad_credito,Originación,categoría,—,Unidad con la que se actualiza el saldo
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,sexo,Persona,categoría,—,Sexo del acreditado. NO entra al modelo; solo se usa para auditar equidad
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,edad_rango_sniiv,Persona,categoría,años,Rango de edad del SNIIV
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,edad_originacion,Persona,entero,años,Edad al otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,ingreso_rango_sniiv,Persona,categoría,UMA,"Rango de ingreso del SNIIV, en UMA"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,salario_uma_originacion,Persona,real,UMA,Salario mensual al otorgamiento expresado en UMA
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,salario_mensual_originacion,Persona,real,pesos,Salario mensual al otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,segmento_vivienda,Vivienda,categoría,—,Segmento de vivienda (económica … residencial plus)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,valor_vivienda,Vivienda,real,pesos,Valor de la vivienda
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,monto_sniiv,Crédito,real,pesos,Monto del crédito reportado en el SNIIV
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,saldo_subcuenta_aplicado,Crédito,real,pesos,Saldo de la subcuenta de vivienda aplicado
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,monto_credito,Crédito,real,pesos,Monto otorgado por el Infonavit
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,ltv_originacion,Crédito,real,proporción,Monto / valor de la vivienda
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,supera_monto_maximo,Crédito,0/1,—,1 si el monto rebasa el máximo de la regla vigente
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,tasa_interes_anual,Crédito,real,%,Tasa anual de origen (tabla por ingreso)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,plazo_meses,Crédito,entero,meses,Plazo pactado
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,uma_mensual_originacion,Brecha SM-UMA,real,pesos,UMA mensual del año de otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,sm_diario_origen,Brecha SM-UMA,real,pesos,Salario mínimo diario del año de otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,uma_diaria_origen,Brecha SM-UMA,real,pesos,UMA diaria del año de otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,brecha_sm_uma_origen,Brecha SM-UMA,real,razón,SM / UMA en el año de otorgamiento (Producto 1)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,brecha_acum_sm_uma_a_2025,Brecha SM-UMA,real,razón,Crecimiento del SM entre origen y 2025 / crecimiento de la UMA en el mismo periodo (Producto 2)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,ingreso_hasta_2_6_uma,Persona,0/1,—,1 si gana 2.6 UMA o menos (umbral de los programas vigentes)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,umi_mensual_originacion,Brecha SM-UMA,real,pesos,UMI mensual del año de otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,saldo_inicial_vsm,Crédito,real,VSM,Saldo inicial expresado en veces salario mínimo
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,mensualidad_inicial,Crédito,real,pesos,Mensualidad al otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,pti_originacion,Crédito,real,proporción,Mensualidad / ingreso al otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,unidad_actual,Situación a dic-2025,categoría,—,Unidad vigente del crédito (VSM o pesos tras conversión)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,convertido_vsm_a_pesos,Situación a dic-2025,0/1,—,1 si el crédito se convirtió de VSM a pesos
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,periodo_conversion,Situación a dic-2025,texto,aaaa-mm,Mes de la conversión
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,edad_actual,Situación a dic-2025,entero,años,Edad al corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,salario_mensual_actual,Situación a dic-2025,real,pesos,Salario mensual al corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,tasa_actual,Situación a dic-2025,real,%,Tasa vigente
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,mensualidad_actual,Situación a dic-2025,real,pesos,Mensualidad vigente
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,pti_actual,Situación a dic-2025,real,proporción,Mensualidad / ingreso al corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,brecha_pago_salario,Situación a dic-2025,real,razón,Crecimiento de la mensualidad / crecimiento del salario desde el origen
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,saldo_actual,Situación a dic-2025,real,pesos,Saldo insoluto al corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,saldo_actual_umas,Situación a dic-2025,real,UMA,Saldo insoluto en UMA mensuales
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,saldo_vs_monto,Situación a dic-2025,real,razón,Saldo / monto otorgado (>1: debe más de lo que recibió)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,total_pagado,Situación a dic-2025,real,pesos,Suma de pagos realizados
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,veces_pagado_vs_monto,Situación a dic-2025,real,razón,Total pagado / monto (≥2.7 activa la liquidación oficial)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,antiguedad_credito_meses,Historial de pago,entero,meses,Meses desde el otorgamiento
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,pagos_esperados,Historial de pago,entero,pagos,Mensualidades exigibles hasta el corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,pagos_realizados,Historial de pago,entero,pagos,Mensualidades pagadas
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,pagos_omitidos_acum,Historial de pago,entero,pagos,Mensualidades no pagadas acumuladas
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,mensualidades_vencidas,Historial de pago,entero,pagos,Mensualidades vencidas al corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,dias_atraso,Historial de pago,entero,días,Días de atraso (30 × mensualidades vencidas)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,regimen_actual,Empleo,categoría,—,"ROA (con empleo formal), REA (sin empleo formal), Prórroga o Liquidado"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,meses_en_rea,Empleo,entero,meses,Meses acumulados sin empleo formal
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,meses_en_rea_racha_actual,Empleo,entero,meses,Meses seguidos sin empleo formal al corte
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,num_prorrogas,Empleo,entero,—,Prórrogas usadas (art. 41 de la Ley del Infonavit)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,etapa_riesgo,Estado,entero,0-3,"0 liquidado, 1 al corriente, 2 con atraso, 3 vencido"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,estatus_credito,Estado,categoría,—,"Vigente, Vencido o Liquidado"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,cartera_vencida,Estado,0/1,—,"1 si tiene 3 o más mensualidades vencidas (objetivo descriptivo de la v1, no del modelo)"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,fecha_corte,Control,fecha,—,Fecha de corte (2025-12-31)
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,origen_dato,Control,texto,—,"Etiqueta heredada del generador; dice ""v2"" aunque el archivo es la base v5 (ver nota)"
+base_sintetica_infonavit_cdmx_2017_2025_v5.csv,version_base,Control,texto,—,Etiqueta heredada; la versión real la fijan la carpeta v5/ y el SHA-256 del manifiesto
+fotos_anuales_infonavit_v5.csv,id_credito,Foto anual,,,Identificador del crédito
+fotos_anuales_infonavit_v5.csv,periodo,Foto anual,,,Mes de la foto (aaaa-mm)
+fotos_anuales_infonavit_v5.csv,anio_foto,Foto anual,,,"Año de la foto (diciembre, 2017-2024)"
+fotos_anuales_infonavit_v5.csv,mes,Foto anual,,,Mes de la foto
+fotos_anuales_infonavit_v5.csv,meses_credito,Foto anual,,,Antigüedad del crédito en meses (el modelo usa antiguedad_credito_anios = meses_credito/12)
+fotos_anuales_infonavit_v5.csv,regimen,Foto anual,,,"ROA, REA o Prórroga; se recodifica en situacion_laboral (variable del modelo)"
+fotos_anuales_infonavit_v5.csv,meses_rea_racha,Foto anual,,,Meses seguidos sin empleo formal (variable del modelo)
+fotos_anuales_infonavit_v5.csv,meses_rea_acum,Foto anual,,,Meses acumulados sin empleo formal
+fotos_anuales_infonavit_v5.csv,salario_mensual,Foto anual,,,Salario mensual en la foto; ingreso_umas = salario_mensual / (UMA diaria del año × 30.4) (variable del modelo)
+fotos_anuales_infonavit_v5.csv,mensualidad_pesos,Foto anual,,,Mensualidad en la foto
+fotos_anuales_infonavit_v5.csv,pti,Foto anual,,,Mensualidad / ingreso (variable del modelo)
+fotos_anuales_infonavit_v5.csv,brecha_pago_salario,Foto anual,,,Crecimiento de la mensualidad / del salario
+fotos_anuales_infonavit_v5.csv,unidad_vigente,Foto anual,,,Unidad del crédito en la foto; se agrupa en tipo_credito (variable del modelo)
+fotos_anuales_infonavit_v5.csv,pago_mes,Foto anual,,,1 si pagó ese mes
+fotos_anuales_infonavit_v5.csv,mensualidades_vencidas,Foto anual,,,"0, 1 o 2 (variable del modelo; las fotos solo incluyen créditos al corriente)"
+fotos_anuales_infonavit_v5.csv,saldo_pesos,Foto anual,,,Saldo en la foto
+fotos_anuales_infonavit_v5.csv,liquidado,Foto anual,,,1 si ya está liquidado
+fotos_anuales_infonavit_v5.csv,vence_12m,Foto anual,,,VARIABLE OBJETIVO: 1 si el crédito llega a 3 mensualidades vencidas en algún mes de los 12 siguientes
+fotos_anuales_infonavit_v5.csv,anio_originacion,Foto anual,,,Año de otorgamiento
+fotos_anuales_infonavit_v5.csv,alcaldia,Foto anual,,,Alcaldía
+fotos_anuales_infonavit_v5.csv,producto,Foto anual,,,Producto (variable del modelo)
+fotos_anuales_infonavit_v5.csv,esquema_credito,Foto anual,,,Esquema de cobro al otorgamiento
+fotos_anuales_infonavit_v5.csv,sexo,Foto anual,,,Solo auditoría de equidad
+fotos_anuales_infonavit_v5.csv,edad_originacion,Foto anual,,,Edad al otorgamiento; edad en la foto = edad_originacion + años transcurridos (variable del modelo)
+fotos_anuales_infonavit_v5.csv,salario_uma_originacion,Foto anual,,,Ingreso en UMA al otorgamiento
+fotos_anuales_infonavit_v5.csv,ltv_originacion,Foto anual,,,Monto / valor
+fotos_anuales_infonavit_v5.csv,pti_originacion,Foto anual,,,PTI al otorgamiento
+fotos_anuales_infonavit_v5.csv,tasa_interes_anual,Foto anual,,,Tasa de origen
+fotos_anuales_infonavit_v5.csv,plazo_meses,Foto anual,,,Plazo
+fotos_anuales_infonavit_v5.csv,segmento_vivienda,Foto anual,,,Segmento
+fotos_anuales_infonavit_v5.csv,modalidad,Foto anual,,,Nueva o usada

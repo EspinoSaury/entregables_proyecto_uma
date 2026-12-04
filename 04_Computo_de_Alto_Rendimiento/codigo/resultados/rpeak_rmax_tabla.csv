@@ -1,0 +1,7 @@
+equipo,Rpeak_GFLOPS,Rmax_GFLOPS
+"i7-13620H, 1 núcleo P (FP64)",78.4,63.2
+"i7-13620H, 16 hilos (FP64)",288-566,274.2
+"i7-13620H, 16 hilos (FP32)",576-1133,568.6
+RTX 5060 Laptop (FP32),9684-15375,9100.0
+"RTX 5060 Laptop (FP16, núcleos tensor)",≈35750 (estimado: 572 AI TOPS FP4 con dispersión /2 /2 /2 /2),28330.0
+A10G (FP32),35000,

@@ -1,0 +1,16 @@
+escenario,alternativa,PTI inicial mediano %,Pago > 25% del ingreso %,Liquidan en plazo %,Cartera vencida 2030 %,VP cobranza (mdp),Quita (mdp),Saldo liberado al final (mdp),ΔVPN vs actual (mdp),Costo por crédito ($)
+Base,A0 Situación actual,11.62,10.07,62.52,25.22,9488.96,0.0,19729.46,0.0,-0.0
+Base,A1 Pesos al 4%,7.23,6.57,82.84,20.85,6617.61,0.0,90.0,-2871.34,136451.28
+Base,A2 Tasa por ingreso + plazo + pago ≤ 25%,9.31,0.0,89.21,21.5,10308.58,0.0,495.69,819.63,-38950.1
+Base,A3 Focalizada,9.31,0.0,88.82,8.15,9649.31,109.23,349.27,160.36,-7620.45
+Base,A4 Recomendación individual,9.63,0.0,85.84,14.79,9950.18,106.29,1129.23,461.23,-21918.34
+Estable,A0 Situación actual,11.68,10.2,62.46,25.32,9783.65,0.0,19767.03,0.0,-0.0
+Estable,A1 Pesos al 4%,7.27,6.66,82.55,20.93,6829.27,0.0,92.83,-2954.38,140397.26
+Estable,A2 Tasa por ingreso + plazo + pago ≤ 25%,9.35,0.0,88.17,21.63,10704.61,0.0,660.05,920.96,-43765.5
+Estable,A3 Focalizada,9.35,0.0,87.66,8.18,10024.04,129.66,473.02,240.38,-11423.5
+Estable,A4 Recomendación individual,9.63,0.0,84.75,14.82,10320.76,125.94,1245.68,537.11,-25524.26
+Estrés inflacionario,A0 Situación actual,11.51,9.68,62.61,25.02,8231.42,0.0,19655.56,0.0,-0.0
+Estrés inflacionario,A1 Pesos al 4%,7.16,6.42,83.34,20.61,5717.45,0.0,85.05,-2513.97,119468.3
+Estrés inflacionario,A2 Tasa por ingreso + plazo + pago ≤ 25%,9.22,0.0,90.64,21.31,8611.05,0.0,265.96,379.63,-18040.52
+Estrés inflacionario,A3 Focalizada,9.22,0.0,90.44,8.07,8011.61,74.49,190.53,-219.81,10445.73
+Estrés inflacionario,A4 Recomendación individual,10.74,0.0,89.22,14.52,8348.55,72.26,982.92,117.13,-5565.99

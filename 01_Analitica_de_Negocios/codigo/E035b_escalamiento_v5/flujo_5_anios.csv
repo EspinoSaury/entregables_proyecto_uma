@@ -1,0 +1,13 @@
+escenario,anio,salidas,entradas,neto,acumulado
+Ahorro operativo + 1% de moras evitadas,0,4885808,0,-4885808,-4885808
+Ahorro operativo + 1% de moras evitadas,1,17347756,301365904,284018148,279132340
+Ahorro operativo + 1% de moras evitadas,2,17347756,301365904,284018148,563150488
+Ahorro operativo + 1% de moras evitadas,3,17347756,301365904,284018148,847168636
+Ahorro operativo + 1% de moras evitadas,4,17347756,301365904,284018148,1131186784
+Ahorro operativo + 1% de moras evitadas,5,17347756,301365904,284018148,1415204932
+Solo ahorro operativo,0,4885808,0,-4885808,-4885808
+Solo ahorro operativo,1,17347756,22965994,5618238,732430
+Solo ahorro operativo,2,17347756,22965994,5618238,6350668
+Solo ahorro operativo,3,17347756,22965994,5618238,11968906
+Solo ahorro operativo,4,17347756,22965994,5618238,17587144
+Solo ahorro operativo,5,17347756,22965994,5618238,23205382

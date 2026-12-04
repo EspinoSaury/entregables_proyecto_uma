@@ -1,0 +1,21 @@
+caso,alt,mensualidad,pti_%,quita,P_vencido_2030_%,VP_cobrado,saldo_liberado
+"1 Con empleo, ingreso medio",A0,5684,8.0,0,9.7,686595,1108
+"2 Con empleo, gana <=2.6 UMA",A0,1617,18.4,0,28.7,201030,948773
+"3 Perdio el empleo, al corriente",A0,721,3.7,0,18.3,87408,475418
+"4 Con empleo, 62+ anios",A0,5003,24.1,0,48.0,271919,0
+5 Sin empleo y ya vencido,A0,2175,26.6,0,62.7,290097,1675117
+"1 Con empleo, ingreso medio",A1,3141,4.4,0,7.7,391631,9063
+"2 Con empleo, gana <=2.6 UMA",A1,1485,16.9,0,27.0,184819,9863
+"3 Perdio el empleo, al corriente",A1,595,3.1,0,16.7,71608,1753
+"4 Con empleo, 62+ anios",A1,3324,16.0,0,39.7,216641,0
+5 Sin empleo y ya vencido,A1,2011,24.6,0,36.7,244033,15374
+"1 Con empleo, ingreso medio",A2,5512,7.7,0,9.7,692536,4364
+"2 Con empleo, gana <=2.6 UMA",A2,1437,16.3,0,26.3,180950,1850
+"3 Perdio el empleo, al corriente",A2,1003,5.2,0,20.7,121975,621
+"4 Con empleo, 62+ anios",A2,2138,10.3,0,31.3,267460,1923
+5 Sin empleo y ya vencido,A2,2042,25.0,0,38.7,267170,3012
+"1 Con empleo, ingreso medio",A3,5512,7.7,0,5.7,664576,5285
+"2 Con empleo, gana <=2.6 UMA",A3,1437,16.3,0,13.0,172394,2145
+"3 Perdio el empleo, al corriente",A3,1003,5.2,0,15.0,112255,554
+"4 Con empleo, 62+ anios",A3,2138,10.3,0,23.3,249032,1562
+5 Sin empleo y ya vencido,A3,1634,20.0,0,26.7,240986,4269

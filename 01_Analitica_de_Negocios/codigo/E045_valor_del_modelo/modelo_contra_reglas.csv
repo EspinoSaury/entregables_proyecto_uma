@@ -1,0 +1,7 @@
+regla,alertas_pct,sensibilidad_pct,precision_pct,veces_mejor_que_azar
+Azar (moneda) con 27.1% de alertas,27.1,26.3,14.7,1.0
+Modelo oficial con su umbral (80% de sensibilidad en 2021),27.1,81.9,45.7,3.0
+Regla 1: todos los que no tienen empleo formal,15.1,74.9,75.2,5.0
+Modelo con el mismo número de alertas que la regla 1,15.1,74.9,75.2,5.0
+Regla 2: sin empleo formal o con 1-2 mensualidades vencidas,20.6,78.1,57.3,3.8
+Modelo con el mismo número de alertas que la regla 2,20.6,78.8,57.8,3.8

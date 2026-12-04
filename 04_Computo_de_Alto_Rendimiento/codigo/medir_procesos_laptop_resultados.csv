@@ -1,0 +1,13 @@
+proceso,procesos,segundos,speedup
+logistica,1,0.042,
+isotonica,1,0.016,
+bootstrap_30,1,1.44,1.0
+bootstrap_30,2,1.087,1.32
+bootstrap_30,4,1.399,1.03
+bootstrap_30,8,1.023,1.41
+bootstrap_30,16,0.707,2.04
+random_forest_200,1,122.043,1.0
+random_forest_200,2,64.046,1.91
+random_forest_200,4,36.422,3.35
+random_forest_200,8,91.919,1.33
+random_forest_200,16,115.056,1.06

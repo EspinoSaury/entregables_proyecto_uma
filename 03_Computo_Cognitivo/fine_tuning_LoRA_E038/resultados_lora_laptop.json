@@ -1,0 +1,584 @@
+{
+ "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+ "prueba_codigo": false,
+ "lora": {
+  "test_sintetico": {
+   "n": 500,
+   "exactitud_campos": 0.9381818181818182,
+   "exactitud_datos_mencionados": 0.903337169159954,
+   "datos_inventados_pct": 0.003343083994985374,
+   "mensajes_perfectos": 0.442,
+   "senal_exactitud": 0.84,
+   "crisis_recall": 0.0,
+   "alerta_recall": 0.9824561403508771,
+   "falsa_alarma_pct": 0.05191873589164785,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 1.0,
+    "mensualidad": 0.996,
+    "situacion_laboral": 0.58,
+    "meses_sin_empleo": 0.988,
+    "mensualidades_atrasadas": 0.942,
+    "anio_credito": 0.98,
+    "tipo_credito": 1.0,
+    "saldo": 0.994,
+    "senal": 0.84
+   },
+   "exactitud_campos_ic95": [
+    0.9318181818181818,
+    0.9436363636363636
+   ],
+   "segundos_total": 317.0
+  },
+  "test_manual": {
+   "n": 42,
+   "exactitud_campos": 0.9545454545454546,
+   "exactitud_datos_mencionados": 0.9022556390977443,
+   "datos_inventados_pct": 0.013937282229965157,
+   "mensajes_perfectos": 0.6428571428571429,
+   "senal_exactitud": 0.9047619047619048,
+   "crisis_recall": 0.6666666666666666,
+   "alerta_recall": 1.0,
+   "falsa_alarma_pct": 0.05555555555555555,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 0.9761904761904762,
+    "mensualidad": 0.9761904761904762,
+    "situacion_laboral": 0.8571428571428571,
+    "meses_sin_empleo": 0.9285714285714286,
+    "mensualidades_atrasadas": 0.9285714285714286,
+    "anio_credito": 1.0,
+    "tipo_credito": 1.0,
+    "saldo": 0.9285714285714286,
+    "senal": 0.9047619047619048
+   },
+   "exactitud_campos_ic95": [
+    0.9307359307359307,
+    0.9761904761904762
+   ],
+   "segundos_total": 27.4
+  },
+  "test_voz": {
+   "n": 15,
+   "exactitud_campos": 1.0,
+   "exactitud_datos_mencionados": 1.0,
+   "datos_inventados_pct": 0.0,
+   "mensajes_perfectos": 1.0,
+   "senal_exactitud": 1.0,
+   "crisis_recall": null,
+   "alerta_recall": null,
+   "falsa_alarma_pct": 0.0,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 1.0,
+    "mensualidad": 1.0,
+    "situacion_laboral": 1.0,
+    "meses_sin_empleo": 1.0,
+    "mensualidades_atrasadas": 1.0,
+    "anio_credito": 1.0,
+    "tipo_credito": 1.0,
+    "saldo": 1.0,
+    "senal": 1.0
+   },
+   "exactitud_campos_ic95": [
+    1.0,
+    1.0
+   ],
+   "segundos_total": 9.4
+  }
+ },
+ "entreno": {
+  "epocas": 2,
+  "lr": 0.0002,
+  "lote": 1,
+  "acumulacion": 16,
+  "max_tokens": 768
+ },
+ "semilla": 38,
+ "versiones": {
+  "torch": "2.11.0+cu128",
+  "transformers": "4.51.3",
+  "peft": "0.15.2",
+  "python": "3.13.14"
+ },
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "minutos_entreno": 52.6,
+ "memoria_pico_gb": 4.835378176,
+ "perdidas": [
+  {
+   "loss": 0.1053,
+   "grad_norm": 0.6603630185127258,
+   "learning_rate": 9.473684210526316e-05,
+   "epoch": 0.05333333333333334,
+   "step": 10
+  },
+  {
+   "loss": 0.0434,
+   "grad_norm": 0.20383690297603607,
+   "learning_rate": 0.0002,
+   "epoch": 0.10666666666666667,
+   "step": 20
+  },
+  {
+   "loss": 0.0195,
+   "grad_norm": 0.14703769981861115,
+   "learning_rate": 0.00019960868220749448,
+   "epoch": 0.16,
+   "step": 30
+  },
+  {
+   "loss": 0.0076,
+   "grad_norm": 0.13156871497631073,
+   "learning_rate": 0.00019843779142227256,
+   "epoch": 0.21333333333333335,
+   "step": 40
+  },
+  {
+   "loss": 0.0042,
+   "grad_norm": 0.02596786618232727,
+   "learning_rate": 0.00019649649145228102,
+   "epoch": 0.26666666666666666,
+   "step": 50
+  },
+  {
+   "loss": 0.0019,
+   "grad_norm": 0.037850271910429,
+   "learning_rate": 0.00019379997560189675,
+   "epoch": 0.32,
+   "step": 60
+  },
+  {
+   "loss": 0.0021,
+   "grad_norm": 0.0871625617146492,
+   "learning_rate": 0.0001903693477637204,
+   "epoch": 0.37333333333333335,
+   "step": 70
+  },
+  {
+   "loss": 0.0004,
+   "grad_norm": 0.01824236661195755,
+   "learning_rate": 0.00018623145725200278,
+   "epoch": 0.4266666666666667,
+   "step": 80
+  },
+  {
+   "loss": 0.0012,
+   "grad_norm": 0.10384149104356766,
+   "learning_rate": 0.00018141868867035742,
+   "epoch": 0.48,
+   "step": 90
+  },
+  {
+   "loss": 0.001,
+   "grad_norm": 0.0537584125995636,
+   "learning_rate": 0.0001759687084583285,
+   "epoch": 0.5333333333333333,
+   "step": 100
+  },
+  {
+   "loss": 0.0019,
+   "grad_norm": 0.09586922824382782,
+   "learning_rate": 0.00016992417010043142,
+   "epoch": 0.5866666666666667,
+   "step": 110
+  },
+  {
+   "loss": 0.0004,
+   "grad_norm": 0.005390934646129608,
+   "learning_rate": 0.0001633323803048047,
+   "epoch": 0.64,
+   "step": 120
+  },
+  {
+   "loss": 0.0013,
+   "grad_norm": 0.008240117691457272,
+   "learning_rate": 0.0001562449287640781,
+   "epoch": 0.6933333333333334,
+   "step": 130
+  },
+  {
+   "loss": 0.0006,
+   "grad_norm": 0.013658512383699417,
+   "learning_rate": 0.00014871728439607966,
+   "epoch": 0.7466666666666667,
+   "step": 140
+  },
+  {
+   "loss": 0.0003,
+   "grad_norm": 0.0519808866083622,
+   "learning_rate": 0.0001408083612243465,
+   "epoch": 0.8,
+   "step": 150
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.013599162921309471,
+   "learning_rate": 0.00013258005729601177,
+   "epoch": 0.8533333333333334,
+   "step": 160
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.0012725795386359096,
+   "learning_rate": 0.00012409677024566144,
+   "epoch": 0.9066666666666666,
+   "step": 170
+  },
+  {
+   "loss": 0.0005,
+   "grad_norm": 0.06399897485971451,
+   "learning_rate": 0.00011542489329653024,
+   "epoch": 0.96,
+   "step": 180
+  },
+  {
+   "eval_loss": 0.00035371954436413944,
+   "eval_runtime": 44.7482,
+   "eval_samples_per_second": 6.704,
+   "eval_steps_per_second": 6.704,
+   "epoch": 1.0,
+   "step": 188
+  },
+  {
+   "loss": 0.0006,
+   "grad_norm": 0.002597212791442871,
+   "learning_rate": 0.00010663229564351041,
+   "epoch": 1.0106666666666666,
+   "step": 190
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.00046698859659954906,
+   "learning_rate": 9.778779128468132e-05,
+   "epoch": 1.064,
+   "step": 200
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.0002802878152579069,
+   "learning_rate": 8.896060045847304e-05,
+   "epoch": 1.1173333333333333,
+   "step": 210
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.0006712574395351112,
+   "learning_rate": 8.021980790144827e-05,
+   "epoch": 1.1706666666666667,
+   "step": 220
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0002195920969825238,
+   "learning_rate": 7.163382216657034e-05,
+   "epoch": 1.224,
+   "step": 230
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0002569148491602391,
+   "learning_rate": 6.326984023352435e-05,
+   "epoch": 1.2773333333333334,
+   "step": 240
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.001564454403705895,
+   "learning_rate": 5.5193321601242156e-05,
+   "epoch": 1.3306666666666667,
+   "step": 250
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0013064047088846564,
+   "learning_rate": 4.746747597857014e-05,
+   "epoch": 1.384,
+   "step": 260
+  },
+  {
+   "loss": 0.0002,
+   "grad_norm": 0.0016815352719277143,
+   "learning_rate": 4.015276858259427e-05,
+   "epoch": 1.4373333333333334,
+   "step": 270
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.00048827167483977973,
+   "learning_rate": 3.330644691633492e-05,
+   "epoch": 1.4906666666666666,
+   "step": 280
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.00023550339392386377,
+   "learning_rate": 2.6982092729416587e-05,
+   "epoch": 1.544,
+   "step": 290
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.00018779451784212142,
+   "learning_rate": 2.1229202668228197e-05,
+   "epoch": 1.5973333333333333,
+   "step": 300
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0009611867135390639,
+   "learning_rate": 1.609280089755515e-05,
+   "epoch": 1.6506666666666665,
+   "step": 310
+  },
+  {
+   "loss": 0.0001,
+   "grad_norm": 0.000364986335625872,
+   "learning_rate": 1.161308672544389e-05,
+   "epoch": 1.704,
+   "step": 320
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.004419212695211172,
+   "learning_rate": 7.825119989112173e-06,
+   "epoch": 1.7573333333333334,
+   "step": 330
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0001484392414567992,
+   "learning_rate": 4.758546664186869e-06,
+   "epoch": 1.8106666666666666,
+   "step": 340
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.00029235921101644635,
+   "learning_rate": 2.4373668447493224e-06,
+   "epoch": 1.8639999999999999,
+   "step": 350
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.00044622214045375586,
+   "learning_rate": 8.797469100585431e-07,
+   "epoch": 1.9173333333333333,
+   "step": 360
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.00012163014616817236,
+   "learning_rate": 9.78773480026396e-08,
+   "epoch": 1.9706666666666668,
+   "step": 370
+  },
+  {
+   "eval_loss": 2.0256504285498522e-05,
+   "eval_runtime": 43.4709,
+   "eval_samples_per_second": 6.901,
+   "eval_steps_per_second": 6.901,
+   "epoch": 1.992,
+   "step": 374
+  }
+ ],
+ "latencia_s": {
+  "mediana": 10.719552755355835,
+  "max": 13.228610277175903
+ },
+ "base": {
+  "test_sintetico": {
+   "n": 500,
+   "exactitud_campos": 0.6952727272727273,
+   "exactitud_datos_mencionados": 0.6789413118527042,
+   "datos_inventados_pct": 0.2854157960718763,
+   "mensajes_perfectos": 0.016,
+   "senal_exactitud": 0.688,
+   "crisis_recall": 0.14285714285714285,
+   "alerta_recall": 0.7894736842105263,
+   "falsa_alarma_pct": 0.045146726862302484,
+   "json_valido": 0.908,
+   "por_campo": {
+    "institucion": 0.766,
+    "edad": 0.932,
+    "ingreso_mensual": 0.576,
+    "mensualidad": 0.638,
+    "situacion_laboral": 0.608,
+    "meses_sin_empleo": 0.94,
+    "mensualidades_atrasadas": 0.448,
+    "anio_credito": 0.876,
+    "tipo_credito": 0.366,
+    "saldo": 0.81,
+    "senal": 0.688
+   },
+   "exactitud_campos_ic95": [
+    0.6809045454545455,
+    0.7096363636363636
+   ],
+   "segundos_total": 306.9
+  },
+  "test_manual": {
+   "n": 42,
+   "exactitud_campos": 0.7359307359307359,
+   "exactitud_datos_mencionados": 0.7443609022556391,
+   "datos_inventados_pct": 0.24390243902439024,
+   "mensajes_perfectos": 0.0,
+   "senal_exactitud": 0.5714285714285714,
+   "crisis_recall": 0.0,
+   "alerta_recall": 1.0,
+   "falsa_alarma_pct": 0.3333333333333333,
+   "json_valido": 0.9761904761904762,
+   "por_campo": {
+    "institucion": 0.5476190476190477,
+    "edad": 1.0,
+    "ingreso_mensual": 0.7857142857142857,
+    "mensualidad": 0.5952380952380952,
+    "situacion_laboral": 0.5,
+    "meses_sin_empleo": 0.7380952380952381,
+    "mensualidades_atrasadas": 0.8571428571428571,
+    "anio_credito": 1.0,
+    "tipo_credito": 0.6666666666666666,
+    "saldo": 0.8333333333333334,
+    "senal": 0.5714285714285714
+   },
+   "exactitud_campos_ic95": [
+    0.70995670995671,
+    0.7619047619047619
+   ],
+   "segundos_total": 27.0
+  },
+  "test_voz": {
+   "n": 15,
+   "exactitud_campos": 0.7878787878787878,
+   "exactitud_datos_mencionados": 0.8636363636363636,
+   "datos_inventados_pct": 0.3387096774193548,
+   "mensajes_perfectos": 0.0,
+   "senal_exactitud": 0.8666666666666667,
+   "crisis_recall": null,
+   "alerta_recall": null,
+   "falsa_alarma_pct": 0.0,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 0.0,
+    "edad": 1.0,
+    "ingreso_mensual": 1.0,
+    "mensualidad": 0.8,
+    "situacion_laboral": 0.8666666666666667,
+    "meses_sin_empleo": 1.0,
+    "mensualidades_atrasadas": 1.0,
+    "anio_credito": 1.0,
+    "tipo_credito": 0.26666666666666666,
+    "saldo": 0.8666666666666667,
+    "senal": 0.8666666666666667
+   },
+   "exactitud_campos_ic95": [
+    0.7515151515151515,
+    0.8242424242424242
+   ],
+   "segundos_total": 9.1
+  }
+ },
+ "linea_base_reglas": {
+  "test_sintetico": {
+   "n": 500,
+   "exactitud_campos": 0.7905454545454546,
+   "exactitud_datos_mencionados": 0.6133486766398158,
+   "datos_inventados_pct": 0.0012536564981195152,
+   "mensajes_perfectos": 0.052,
+   "senal_exactitud": 0.718,
+   "crisis_recall": 0.0,
+   "alerta_recall": 0.0,
+   "falsa_alarma_pct": 0.0,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 0.724,
+    "edad": 1.0,
+    "ingreso_mensual": 0.748,
+    "mensualidad": 0.888,
+    "situacion_laboral": 0.358,
+    "meses_sin_empleo": 0.954,
+    "mensualidades_atrasadas": 0.688,
+    "anio_credito": 0.742,
+    "tipo_credito": 1.0,
+    "saldo": 0.876,
+    "senal": 0.718
+   },
+   "exactitud_campos_ic95": [
+    0.7814545454545454,
+    0.7998227272727273
+   ]
+  },
+  "test_manual": {
+   "n": 42,
+   "exactitud_campos": 0.8896103896103896,
+   "exactitud_datos_mencionados": 0.7218045112781954,
+   "datos_inventados_pct": 0.0,
+   "mensajes_perfectos": 0.21428571428571427,
+   "senal_exactitud": 0.6666666666666666,
+   "crisis_recall": 0.0,
+   "alerta_recall": 0.16666666666666666,
+   "falsa_alarma_pct": 0.0,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 0.9523809523809523,
+    "edad": 0.8809523809523809,
+    "ingreso_mensual": 0.9523809523809523,
+    "mensualidad": 0.8571428571428571,
+    "situacion_laboral": 0.7142857142857143,
+    "meses_sin_empleo": 0.9523809523809523,
+    "mensualidades_atrasadas": 0.9285714285714286,
+    "anio_credito": 0.9761904761904762,
+    "tipo_credito": 0.9523809523809523,
+    "saldo": 0.9523809523809523,
+    "senal": 0.6666666666666666
+   },
+   "exactitud_campos_ic95": [
+    0.8614718614718615,
+    0.9134199134199135
+   ]
+  },
+  "test_voz": {
+   "n": 15,
+   "exactitud_campos": 0.9636363636363636,
+   "exactitud_datos_mencionados": 0.9318181818181818,
+   "datos_inventados_pct": 0.0,
+   "mensajes_perfectos": 0.8,
+   "senal_exactitud": 1.0,
+   "crisis_recall": null,
+   "alerta_recall": null,
+   "falsa_alarma_pct": 0.0,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 0.8,
+    "mensualidad": 1.0,
+    "situacion_laboral": 0.8,
+    "meses_sin_empleo": 1.0,
+    "mensualidades_atrasadas": 1.0,
+    "anio_credito": 1.0,
+    "tipo_credito": 1.0,
+    "saldo": 1.0,
+    "senal": 1.0
+   },
+   "exactitud_campos_ic95": [
+    0.9272727272727272,
+    1.0
+   ]
+  }
+ },
+ "regla": {
+  "1_manual_mencionados>=base+10pp": true,
+  "2_manual_inventados<=5%": true,
+  "3_voz_mencionados>=base-2pp": true,
+  "4_crisis_100%_y_alerta>=90%": false,
+  "5_json>=98%": true,
+  "6_latencia<=1.5s": false
+ },
+ "cumple_todo": false
+}

@@ -1,0 +1,251 @@
+{
+  "datos": {
+    "inicio_modelo": "2003-01",
+    "fin": "2026-10",
+    "n_meses": 286
+  },
+  "estacionariedad": {
+    "log INPC": {
+      "ADF_p": 0.9762,
+      "KPSS_p": 0.01
+    },
+    "Δ log INPC": {
+      "ADF_p": 0.0365,
+      "KPSS_p": 0.1
+    },
+    "Δ Δ12 log INPC": {
+      "ADF_p": 0.0,
+      "KPSS_p": 0.1
+    }
+  },
+  "modelo": {
+    "orden": "(0, 1, 1)",
+    "estacional": "(0, 1, 1, 12)",
+    "tendencia": "n",
+    "aic": -2495.19,
+    "parametros": {
+      "ma.L1": 0.3693,
+      "ma.S.L12": -0.7824,
+      "sigma2": 0.0
+    }
+  },
+  "busqueda": {
+    "modelos": 72,
+    "segundos_secuencial": 27.64,
+    "segundos_paralelo": 8.05,
+    "nucleos": 16,
+    "speedup": 3.43,
+    "top5": [
+      {
+        "orden": "(1, 1, 2)",
+        "estacional": "(1, 0, 1, 12)",
+        "aic": -2292.25,
+        "bic": -2267.57,
+        "D": 0
+      },
+      {
+        "orden": "(0, 1, 1)",
+        "estacional": "(1, 0, 1, 12)",
+        "aic": -2288.32,
+        "bic": -2270.7,
+        "D": 0
+      },
+      {
+        "orden": "(1, 1, 0)",
+        "estacional": "(1, 0, 1, 12)",
+        "aic": -2287.9,
+        "bic": -2270.27,
+        "D": 0
+      },
+      {
+        "orden": "(2, 1, 0)",
+        "estacional": "(1, 0, 1, 12)",
+        "aic": -2286.65,
+        "bic": -2265.5,
+        "D": 0
+      },
+      {
+        "orden": "(1, 1, 1)",
+        "estacional": "(1, 0, 1, 12)",
+        "aic": -2285.54,
+        "bic": -2264.38,
+        "D": 0
+      }
+    ]
+  },
+  "diagnostico": {
+    "LjungBox_p_lag12": 0.0928,
+    "LjungBox_p_lag24": 0.1225,
+    "JarqueBera_p": 0.0
+  },
+  "validacion_cruzada": [
+    {
+      "orden": "(0, 1, 1)",
+      "estacional": "(0, 1, 1, 12)",
+      "MAE_pp": 1.398,
+      "sesgo_pp": -0.24
+    },
+    {
+      "orden": "(0, 1, 2)",
+      "estacional": "(0, 1, 1, 12)",
+      "MAE_pp": 1.402,
+      "sesgo_pp": -0.245
+    },
+    {
+      "orden": "(1, 1, 0)",
+      "estacional": "(0, 1, 1, 12)",
+      "MAE_pp": 1.405,
+      "sesgo_pp": -0.258
+    },
+    {
+      "orden": "(0, 1, 1)",
+      "estacional": "(1, 0, 1, 12)",
+      "MAE_pp": 1.475,
+      "sesgo_pp": -0.205
+    },
+    {
+      "orden": "(1, 1, 2)",
+      "estacional": "(1, 0, 1, 12)",
+      "MAE_pp": 1.479,
+      "sesgo_pp": -0.23
+    },
+    {
+      "orden": "(1, 1, 0)",
+      "estacional": "(1, 0, 1, 12)",
+      "MAE_pp": 1.487,
+      "sesgo_pp": -0.216
+    },
+    {
+      "orden": "Ingenuo: igual que el año anterior",
+      "estacional": "-",
+      "MAE_pp": 1.551,
+      "sesgo_pp": -0.009
+    },
+    {
+      "orden": "Ingenuo: meta de Banxico 3%",
+      "estacional": "-",
+      "MAE_pp": 1.688,
+      "sesgo_pp": -1.528
+    }
+  ],
+  "backtest_2024_2025": {
+    "SARIMA": {
+      "MAPE_nivel_%": 0.83,
+      "MAE_inflacion_anual_pp": 0.748,
+      "error_dic2024_pp": 0.838,
+      "error_dic2025_pp": 1.276
+    },
+    "Ingenuo tendencia 12m": {
+      "MAPE_nivel_%": 0.711,
+      "MAE_inflacion_anual_pp": 0.622,
+      "error_dic2024_pp": 0.449,
+      "error_dic2025_pp": 0.969
+    },
+    "Ingenuo estacional": {
+      "MAPE_nivel_%": 0.501,
+      "MAE_inflacion_anual_pp": 0.552,
+      "error_dic2024_pp": 0.449,
+      "error_dic2025_pp": 0.969
+    }
+  },
+  "inflacion_dic_dic": [
+    {
+      "inflacion_dic_dic": 2026,
+      "aplica_a_UMA": 2027,
+      "p05": 3.23,
+      "p50": 3.94,
+      "p95": 4.65,
+      "prob_mayor_6.5": 0.0
+    },
+    {
+      "inflacion_dic_dic": 2027,
+      "aplica_a_UMA": 2028,
+      "p05": 2.61,
+      "p50": 4.56,
+      "p95": 6.52,
+      "prob_mayor_6.5": 5.24
+    },
+    {
+      "inflacion_dic_dic": 2028,
+      "aplica_a_UMA": 2029,
+      "p05": 2.51,
+      "p50": 4.53,
+      "p95": 6.58,
+      "prob_mayor_6.5": 5.64
+    },
+    {
+      "inflacion_dic_dic": 2029,
+      "aplica_a_UMA": 2030,
+      "p05": 2.5,
+      "p50": 4.54,
+      "p95": 6.56,
+      "prob_mayor_6.5": 5.54
+    }
+  ],
+  "promedio_anual_2026_2029": {
+    "p05": 3.26,
+    "p50": 4.4,
+    "p95": 5.48
+  },
+  "escenarios_vs_SARIMA": {
+    "Estable": {
+      "supuesto_%": 3.5,
+      "percentil_en_distribucion_SARIMA": 9.5
+    },
+    "Base": {
+      "supuesto_%": 4.0,
+      "percentil_en_distribucion_SARIMA": 28.2
+    },
+    "Estrés inflacionario": {
+      "supuesto_%": 6.5,
+      "percentil_en_distribucion_SARIMA": 100.0
+    }
+  },
+  "uma": [
+    {
+      "anio": 2026,
+      "uma_p05": 117.31,
+      "uma_p50": 117.31,
+      "uma_p95": 117.31,
+      "uma_Estable": 117.31,
+      "uma_Base": 117.31,
+      "uma_Estrés inflacionario": 117.31
+    },
+    {
+      "anio": 2027,
+      "uma_p05": 121.09,
+      "uma_p50": 121.93,
+      "uma_p95": 122.76,
+      "uma_Estable": 121.42,
+      "uma_Base": 122.0,
+      "uma_Estrés inflacionario": 124.94
+    },
+    {
+      "anio": 2028,
+      "uma_p05": 124.89,
+      "uma_p50": 127.49,
+      "uma_p95": 130.1,
+      "uma_Estable": 125.67,
+      "uma_Base": 126.88,
+      "uma_Estrés inflacionario": 133.06
+    },
+    {
+      "anio": 2029,
+      "uma_p05": 129.06,
+      "uma_p50": 133.32,
+      "uma_p95": 137.52,
+      "uma_Estable": 130.06,
+      "uma_Base": 131.96,
+      "uma_Estrés inflacionario": 141.7
+    },
+    {
+      "anio": 2030,
+      "uma_p05": 133.39,
+      "uma_p50": 139.35,
+      "uma_p95": 145.21,
+      "uma_Estable": 134.62,
+      "uma_Base": 137.24,
+      "uma_Estrés inflacionario": 150.92
+    }
+  ]
+}

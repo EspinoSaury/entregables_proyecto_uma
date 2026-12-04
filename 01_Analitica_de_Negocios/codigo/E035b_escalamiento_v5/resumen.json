@@ -1,0 +1,105 @@
+{
+ "tipo_cambio": 19.0228,
+ "supuestos": {
+  "prevalencia_alerta": {
+   "valor": 0.2710064948271888,
+   "fuente": "E037 s42: la logística lineal oficial en v5 alerta a 27.10% de las fotos de prueba 2022-2024 (umbral 0.0599)"
+  },
+  "sensibilidad": {
+   "valor": 0.8194855247826477,
+   "fuente": "E037 s42: con esas alertas detecta 81.95% de quienes caen en mora en 12 meses (v5)"
+  },
+  "tasa_mora_12m": {
+   "valor": 0.15127930468739406,
+   "fuente": "E037 s42: 11,157 eventos en 73,751 fotos de prueba 2022-2024 (15.13%), el mismo conjunto de las otras 2 cifras"
+  },
+  "costo_contacto": {
+   "valor": 45.662100456621005,
+   "fuente": "Moody's Local 2023: 438 cuentas por asesor telefónico al mes; costo de asesor junior $20,000/mes (clase 13-15)"
+  },
+  "min_revision_caso": {
+   "valor": 10,
+   "fuente": "Incidente de Analítica: 10 minutos por expediente"
+  },
+  "costo_hora_analista": {
+   "valor": 187.5,
+   "fuente": "Clase 13-15: analista junior $25-35 mil al mes de costo empresa; 160 h"
+  },
+  "tokens_entrada_conv": {
+   "valor": 3000,
+   "fuente": "Supuesto: conversación de 4 turnos con contexto de herramientas"
+  },
+  "tokens_salida_conv": {
+   "valor": 800,
+   "fuente": "Supuesto"
+  },
+  "usd_millon_entrada": {
+   "valor": 0.59,
+   "fuente": "Groq, Llama 3.3 70B (CloudZero, oct-2026)"
+  },
+  "usd_millon_salida": {
+   "valor": 0.79,
+   "fuente": "Groq, Llama 3.3 70B (CloudZero, oct-2026)"
+  },
+  "fraccion_voz": {
+   "valor": 0.3,
+   "fuente": "Supuesto: 30% de conversaciones por voz (personas mayores)"
+  },
+  "min_audio_conv": {
+   "valor": 1.5,
+   "fuente": "Supuesto: 1.5 minutos de audio por conversación"
+  },
+  "veces_tiempo_real_gpu": {
+   "valor": 21.8,
+   "fuente": "Prueba de voz en RTX 5060: Whisper small transcribe 21.8 veces más rápido que el tiempo real"
+  },
+  "usd_hora_gpu": {
+   "valor": 1.006,
+   "fuente": "AWS g5.xlarge (A10G), on-demand us-east-1"
+  },
+  "quita_vpn_por_credito_base": {
+   "valor": 19352.481147006798,
+   "fuente": "E029 S4 (v5): ΔVPN de A3 en escenario Base / créditos del universo"
+  },
+  "quita_vpn_por_credito_estres": {
+   "valor": 2874.4995810445953,
+   "fuente": "E029 S4 (v5): ΔVPN de A3 en estrés inflacionario"
+  },
+  "fraccion_universo_si": {
+   "valor": 0.4970614095978527,
+   "fuente": "Base v5: créditos anteriores a mayo de 2021 / créditos activos"
+  },
+  "saldo_promedio": {
+   "valor": 318956.0473300748,
+   "fuente": "Infonavit mar-2024: cartera total / número de créditos hipotecarios"
+  },
+  "perdida_dado_incumplimiento": {
+   "valor": 0.7678,
+   "fuente": "Infonavit mar-2024: cobertura de la cartera en etapa 3 (reserva / saldo vencido)"
+  },
+  "mora_evitada_por_alerta": {
+   "valor": 0.01,
+   "fuente": "SUPUESTO conservador: 1 de cada 100 alertas correctas evita caer en mora gracias al contacto temprano"
+  }
+ },
+ "salarios_mes": {
+  "Project manager de datos": 70000,
+  "Científico de datos": 90000,
+  "Ingeniero de datos": 70000,
+  "Analista de datos": 30000,
+  "Especialista en seguridad": 80000,
+  "Ingeniero MLOps": 85000
+ },
+ "F2_metricas": {
+  "Ahorro operativo + 1% de moras evitadas": {
+   "break_even_anios": 0.02,
+   "roi_5_anios_pct": 1544.6,
+   "vpn_10pct": 1071766430
+  },
+  "Solo ahorro operativo": {
+   "break_even_anios": 0.87,
+   "roi_5_anios_pct": 25.3,
+   "vpn_10pct": 16411734
+  }
+ }
+}

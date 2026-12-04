@@ -1,0 +1,25 @@
+escenario,politica,vencida,vencida_sd,dvpn,dvpn_sd,vencida_ic_lo,vencida_ic_hi,dvpn_ic_lo,dvpn_ic_hi
+Base,A0 Sin cambios,27.5,0.32,0.0,0.0,27.35,27.65,0.0,0.0
+Base,A1 Pesos al 4%,21.07,0.31,-3100.48,4.97,20.92,21.21,-3102.81,-3098.16
+Base,A2 Tasa por ingreso,22.11,0.24,763.87,4.66,22.0,22.23,761.69,766.05
+Base,A3 Para todos,17.53,0.21,-204.64,4.29,17.44,17.63,-206.64,-202.63
+Base,A4 Motor individual,19.83,0.24,75.01,3.46,19.72,19.94,73.39,76.63
+Base,A5 Propuesta,18.87,0.21,-31.01,3.83,18.77,18.97,-32.81,-29.22
+Base,Solo el modelo,19.07,0.2,-15.61,3.74,18.97,19.16,-17.36,-13.86
+Base,Solo la regla,19.38,0.22,20.7,3.57,19.27,19.48,19.03,22.37
+Estable,A0 Sin cambios,27.79,0.32,0.0,0.0,27.65,27.94,0.0,0.0
+Estable,A1 Pesos al 4%,21.3,0.31,-3187.49,5.13,21.16,21.44,-3189.89,-3185.08
+Estable,A2 Tasa por ingreso,22.33,0.23,837.44,4.77,22.22,22.44,835.21,839.67
+Estable,A3 Para todos,17.67,0.21,-162.64,4.46,17.57,17.77,-164.73,-160.56
+Estable,A4 Motor individual,19.99,0.24,107.25,3.27,19.87,20.1,105.72,108.78
+Estable,A5 Propuesta,19.03,0.21,10.37,3.73,18.93,19.13,8.62,12.11
+Estable,Solo el modelo,19.22,0.21,25.74,3.63,19.13,19.32,24.04,27.44
+Estable,Solo la regla,19.54,0.22,61.45,3.34,19.43,19.64,59.89,63.02
+Estrés inflacionario,A0 Sin cambios,26.97,0.32,0.0,0.0,26.82,27.11,0.0,0.0
+Estrés inflacionario,A1 Pesos al 4%,20.6,0.3,-2725.01,4.31,20.47,20.74,-2727.02,-2722.99
+Estrés inflacionario,A2 Tasa por ingreso,21.73,0.24,330.5,3.92,21.61,21.84,328.66,332.33
+Estrés inflacionario,A3 Para todos,17.25,0.21,-558.55,4.45,17.16,17.35,-560.63,-556.47
+Estrés inflacionario,A4 Motor individual,19.94,0.26,-221.86,3.52,19.81,20.06,-223.51,-220.22
+Estrés inflacionario,A5 Propuesta,18.57,0.22,-390.15,3.69,18.47,18.67,-391.88,-388.42
+Estrés inflacionario,Solo el modelo,18.76,0.21,-374.82,3.65,18.67,18.86,-376.52,-373.11
+Estrés inflacionario,Solo la regla,19.06,0.22,-338.91,3.42,18.95,19.16,-340.51,-337.32

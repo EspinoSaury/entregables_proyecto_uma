@@ -1,0 +1,20 @@
+{
+ "fotos_prueba": 73751,
+ "eventos": 11157,
+ "faltante_ingreso_pct": 0.2958061585605619,
+ "faltante_ingreso_bajo_pct": 0.6291444944740073,
+ "faltante_ingreso_resto_pct": 0.28438604364166714,
+ "ingreso_cero": 1051,
+ "faltante_historial_pct": 0.17979417228240974,
+ "empleo_desactualizado": 6331,
+ "perdieron_empleo_y_figuran_empleados": 4052,
+ "recuperaron_y_figuran_sin_empleo": 1364,
+ "cambian_de_clasificacion": 4932,
+ "cambian_pct": 0.06687366950956597,
+ "error_mediano_MICE_pct": 3.099900680814549,
+ "error_mediano_mediana_por_producto_pct": 30.049960353406146,
+ "umbral": 0.05989732569123506,
+ "sha_datos": "ac74f76db1ec",
+ "semilla": 42,
+ "con_dato_de_junio_pct": 0.9018725169828206
+}

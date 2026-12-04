@@ -1,0 +1,66 @@
+{
+  "eficiencia_1_nucleo": 0.8061224489795918,
+  "eficiencia_16_hilos_vs_turbo": 0.4841101694915253,
+  "eficiencia_16_hilos_vs_base": 0.9520833333333333,
+  "escalamiento_16_hilos_vs_1": 4.3386075949367084,
+  "cociente_calculo_GPU_CPU": [
+    17.032149138234256,
+    27.040731621526557
+  ],
+  "cociente_memoria_GPU_CPU": [
+    4.615384615384615,
+    6.575342465753425
+  ],
+  "cociente_memoria_medido": 5.224315068493151,
+  "cociente_calculo_medido": [
+    16.004220893422442,
+    49.82412944073162
+  ],
+  "gpu_medida": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "TFLOPS_FP32": 9.1,
+    "TFLOPS_FP16_tensor": 28.33,
+    "GBs_copia": 305.1
+  },
+  "eficiencia_gpu_fp32_vs_rpeak": [
+    0.5918560606060606,
+    0.939647766323024
+  ],
+  "eficiencia_memoria_gpu": 0.79453125,
+  "cpu_medianas": {
+    "FP64_16": 274.2,
+    "FP32_16": 568.6,
+    "FP64_1": 63.2
+  },
+  "cpu_rango_FP64_16": [
+    264.4,
+    284.8
+  ],
+  "speedup_whisper_observado": 4.471698113207547,
+  "balance_CPU_FLOP_por_byte": [
+    6.834134615384616,
+    9.736301369863014
+  ],
+  "balance_RTX_FLOP_por_byte": [
+    25.22,
+    40.04
+  ],
+  "bw_cpu_teorico": 83.2,
+  "bw_cpu_medido_1_hilo": 32.9,
+  "bw_cpu_medido_max": 58.4,
+  "bw_por_hilos": {
+    "1": 33.0,
+    "2": 49.8,
+    "4": 53.9,
+    "6": 55.9,
+    "8": 56.0,
+    "12": 58.4,
+    "16": 57.4
+  },
+  "rpeak_cpu_fp64": {
+    "base": 288.0,
+    "turbo_todos": 566.4000000000001
+  },
+  "rpeak_1_nucleo": 78.4
+}

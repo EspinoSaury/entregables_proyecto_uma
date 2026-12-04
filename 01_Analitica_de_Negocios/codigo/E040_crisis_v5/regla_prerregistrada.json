@@ -1,0 +1,14 @@
+{
+ "validez_reproduce_E037": true,
+ "A": {
+  "AUC": 0.8844864601581321,
+  "alertas": 0.2710064948271888,
+  "sens": 0.8194855247826477
+ },
+ "preguntas": {
+  "P1": true,
+  "P2": true,
+  "P3": true,
+  "P4": true
+ }
+}

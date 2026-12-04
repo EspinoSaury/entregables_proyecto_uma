@@ -1,0 +1,7 @@
+semilla,variante,auc_prueba
+s42,Modelo oficial (todas las variables),0.8844864601581321
+s42,Sin mensualidades vencidas,0.8799904776504655
+s42,Sin meses sin empleo (racha),0.8844176318841559
+s42,Sin atrasos ni meses sin empleo,0.879204924337312
+s42,"Sin atrasos, meses sin empleo ni situación laboral",0.620458320154982
+s42,Regla «sin empleo formal» (0/1),0.8526874847058025

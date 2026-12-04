@@ -1,0 +1,21 @@
+grupo,alternativa,creditos,pti,liquida,vencida
+60 años o más,A0 Situación actual,1313,12.65,77.15,66.72
+60 años o más,A1 Pesos al 4%,1313,9.39,99.92,70.45
+60 años o más,A2 Tasa por ingreso + plazo + pago ≤ 25%,1313,6.55,26.96,73.19
+60 años o más,A3 Focalizada,1313,6.55,25.36,46.92
+60 años o más,A4 Recomendación individual,1313,8.48,35.72,50.19
+Ingreso ≤ 2.6 UMA,A0 Situación actual,446,24.54,19.28,66.14
+Ingreso ≤ 2.6 UMA,A1 Pesos al 4%,446,19.7,33.63,55.83
+Ingreso ≤ 2.6 UMA,A2 Tasa por ingreso + plazo + pago ≤ 25%,446,15.88,12.56,54.48
+Ingreso ≤ 2.6 UMA,A3 Focalizada,446,15.88,13.0,28.48
+Ingreso ≤ 2.6 UMA,A4 Recomendación individual,446,16.8,14.35,36.32
+Resto,A0 Situación actual,10031,9.99,49.41,42.41
+Resto,A1 Pesos al 4%,10031,5.7,37.59,33.48
+Resto,A2 Tasa por ingreso + plazo + pago ≤ 25%,10031,8.66,32.97,35.5
+Resto,A3 Focalizada,10031,8.66,33.28,19.88
+Resto,A4 Recomendación individual,10031,8.77,34.26,28.25
+Sin empleo formal,A0 Situación actual,9692,16.65,31.31,92.7
+Sin empleo formal,A1 Pesos al 4%,9692,12.49,48.37,80.3
+Sin empleo formal,A2 Tasa por ingreso + plazo + pago ≤ 25%,9692,14.44,18.63,83.97
+Sin empleo formal,A3 Focalizada,9692,14.44,18.74,60.35
+Sin empleo formal,A4 Recomendación individual,9692,14.81,20.56,65.69

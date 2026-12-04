@@ -1,0 +1,93 @@
+{
+ "fotos_prueba": 73751,
+ "moras_total": 11157,
+ "creditos_prueba": 33239,
+ "faltante_ingreso_pct": 29.6,
+ "ingresos_cero": 1051,
+ "faltante_historial_pct": 18.0,
+ "empleo_desactualizado": 6331,
+ "perdieron_empleo_y_figuran_empleados": 4052,
+ "clasificaciones_invertidas": 4932,
+ "alto_a_bajo": 4263,
+ "bajo_a_alto": 669,
+ "moras_excluidas": 1474,
+ "saldo_excluidas_mdp": 697.8,
+ "excluidas_bajo_ingreso": 92,
+ "excluidas_60_mas": 234,
+ "escenarios": {
+  "A. Datos limpios (referencia)": {
+   "AUC": 0.8844864601581321,
+   "sensibilidad": 0.8194855247826477,
+   "especificidad": 0.8267565581365626,
+   "precision": 0.45744734077150145,
+   "alertas_pct": 0.2710064948271888,
+   "FN_escapan": 2014.0,
+   "FP": 10844.0
+  },
+  "B. Sistema actual: faltante = 0, datos de junio": {
+   "AUC": 0.8204253277749838,
+   "sensibilidad": 0.6898807923276866,
+   "especificidad": 0.8610729462887817,
+   "precision": 0.46952967730128714,
+   "alertas_pct": 0.22227495220403792,
+   "FN_escapan": 3460.0,
+   "FP": 8696.0
+  },
+  "C1. Validación + MICE (empleo aún de junio)": {
+   "AUC": 0.822631014276568,
+   "sensibilidad": 0.7165904813121807,
+   "especificidad": 0.8275553567434578,
+   "precision": 0.4255149289477886,
+   "alertas_pct": 0.2547626472861385,
+   "FN_escapan": 3162.0,
+   "FP": 10794.0
+  },
+  "C2. Validación + MICE + empleo actualizado": {
+   "AUC": 0.8844660681334646,
+   "sensibilidad": 0.8208299722147531,
+   "especificidad": 0.8226028053807074,
+   "precision": 0.45197907412891125,
+   "alertas_pct": 0.2747352578270125,
+   "FN_escapan": 1999.0,
+   "FP": 11104.0
+  }
+ },
+ "escapes_por_grupo": [
+  {
+   "grupo": "Ingreso > 2.6 UMA",
+   "escapan_A": 0.1828,
+   "escapan_B": 0.3091,
+   "escapan_C2": 0.1819
+  },
+  {
+   "grupo": "Ingreso ≤ 2.6 UMA",
+   "escapan_A": 0.1236,
+   "escapan_B": 0.3341,
+   "escapan_C2": 0.1121
+  },
+  {
+   "grupo": "60 años o más",
+   "escapan_A": 0.1096,
+   "escapan_B": 0.2121,
+   "escapan_C2": 0.1063
+  },
+  {
+   "grupo": "Menos de 60",
+   "escapan_A": 0.1972,
+   "escapan_B": 0.3332,
+   "escapan_C2": 0.1963
+  },
+  {
+   "grupo": "Hombre",
+   "escapan_A": 0.1823,
+   "escapan_B": 0.3122,
+   "escapan_C2": 0.1812
+  },
+  {
+   "grupo": "Mujer",
+   "escapan_A": 0.1783,
+   "escapan_B": 0.3075,
+   "escapan_C2": 0.1767
+  }
+ ]
+}

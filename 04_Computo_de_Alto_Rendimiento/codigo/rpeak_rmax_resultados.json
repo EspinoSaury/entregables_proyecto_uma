@@ -1,0 +1,37 @@
+{
+  "equipo": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "hilos_logicos": 16,
+    "python": "3.13.14",
+    "numpy": "2.4.6",
+    "blas": [
+      [
+        "openblas",
+        16
+      ]
+    ]
+  },
+  "cpu_todos_los_hilos": {
+    "GFLOPS_FP64": 284.8,
+    "n_FP64": 6144,
+    "GFLOPS_FP32": 571.9,
+    "n_FP32": 8192
+  },
+  "cpu_un_hilo": {
+    "GFLOPS_FP64": 63.2,
+    "n_FP64": 6144,
+    "GFLOPS_FP32": 130.1,
+    "n_FP32": 8192
+  },
+  "memoria_cpu": {
+    "GBs_copia": 32.9
+  },
+  "gpu": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "TFLOPS_FP32": 9.1,
+    "TFLOPS_FP16_tensor": 28.33,
+    "GBs_copia": 305.1
+  },
+  "fecha": "2026-11-26 21:02"
+}

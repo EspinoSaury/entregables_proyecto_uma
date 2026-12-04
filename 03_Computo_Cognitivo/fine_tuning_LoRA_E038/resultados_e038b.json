@@ -1,0 +1,153 @@
+{
+ "latencia_fusionado": {
+  "mediana": 4.991826299985405,
+  "max": 9.975318600074388,
+  "tokens_generados_mediana": 95.5,
+  "tokens_por_segundo_mediana": 19.3796383238263,
+  "tokens_prompt_mediana": 535.0
+ },
+ "latencia_sin_fusionar": {
+  "mediana": 10.719552755355835,
+  "max": 13.228610277175903
+ },
+ "fusionado": {
+  "test_sintetico": {
+   "n": 500,
+   "exactitud_campos": 0.9381818181818182,
+   "exactitud_datos_mencionados": 0.9037207518220176,
+   "datos_inventados_pct": 0.003343083994985374,
+   "mensajes_perfectos": 0.444,
+   "senal_exactitud": 0.838,
+   "crisis_recall": 0.0,
+   "alerta_recall": 0.9824561403508771,
+   "falsa_alarma_pct": 0.05191873589164785,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 1.0,
+    "mensualidad": 0.996,
+    "situacion_laboral": 0.582,
+    "meses_sin_empleo": 0.988,
+    "mensualidades_atrasadas": 0.942,
+    "anio_credito": 0.98,
+    "tipo_credito": 1.0,
+    "saldo": 0.994,
+    "senal": 0.838
+   },
+   "exactitud_campos_ic95": [
+    0.9318181818181818,
+    0.9436363636363636
+   ],
+   "segundos_total": 289.3
+  },
+  "test_manual": {
+   "n": 42,
+   "exactitud_campos": 0.9502164502164502,
+   "exactitud_datos_mencionados": 0.9022556390977443,
+   "datos_inventados_pct": 0.017421602787456445,
+   "mensajes_perfectos": 0.6190476190476191,
+   "senal_exactitud": 0.8809523809523809,
+   "crisis_recall": 0.6666666666666666,
+   "alerta_recall": 1.0,
+   "falsa_alarma_pct": 0.05555555555555555,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 0.9761904761904762,
+    "mensualidad": 0.9761904761904762,
+    "situacion_laboral": 0.8571428571428571,
+    "meses_sin_empleo": 0.9047619047619048,
+    "mensualidades_atrasadas": 0.9285714285714286,
+    "anio_credito": 1.0,
+    "tipo_credito": 1.0,
+    "saldo": 0.9285714285714286,
+    "senal": 0.8809523809523809
+   },
+   "exactitud_campos_ic95": [
+    0.922077922077922,
+    0.974025974025974
+   ],
+   "segundos_total": 26.6
+  },
+  "test_voz": {
+   "n": 15,
+   "exactitud_campos": 1.0,
+   "exactitud_datos_mencionados": 1.0,
+   "datos_inventados_pct": 0.0,
+   "mensajes_perfectos": 1.0,
+   "senal_exactitud": 1.0,
+   "crisis_recall": null,
+   "alerta_recall": null,
+   "falsa_alarma_pct": 0.0,
+   "json_valido": 1.0,
+   "por_campo": {
+    "institucion": 1.0,
+    "edad": 1.0,
+    "ingreso_mensual": 1.0,
+    "mensualidad": 1.0,
+    "situacion_laboral": 1.0,
+    "meses_sin_empleo": 1.0,
+    "mensualidades_atrasadas": 1.0,
+    "anio_credito": 1.0,
+    "tipo_credito": 1.0,
+    "saldo": 1.0,
+    "senal": 1.0
+   },
+   "exactitud_campos_ic95": [
+    1.0,
+    1.0
+   ],
+   "segundos_total": 9.1
+  }
+ },
+ "diferencia_mencionados": {
+  "test_sintetico": 0.00038358266206361957,
+  "test_manual": 0.0,
+  "test_voz": 0.0
+ },
+ "rendimiento_por_lote": [
+  {
+   "lote": 1,
+   "segundos_32_mensajes": 171.6,
+   "mensajes_por_segundo": 0.19,
+   "memoria_pico_gb": 3.16
+  },
+  {
+   "lote": 4,
+   "segundos_32_mensajes": 62.5,
+   "mensajes_por_segundo": 0.51,
+   "memoria_pico_gb": 3.37
+  },
+  {
+   "lote": 8,
+   "segundos_32_mensajes": 27.8,
+   "mensajes_por_segundo": 1.15,
+   "memoria_pico_gb": 3.57
+  },
+  {
+   "lote": 16,
+   "segundos_32_mensajes": 20.8,
+   "mensajes_por_segundo": 1.54,
+   "memoria_pico_gb": 4.02
+  },
+  {
+   "lote": 32,
+   "segundos_32_mensajes": 18.1,
+   "mensajes_por_segundo": 1.77,
+   "memoria_pico_gb": 4.93
+  }
+ ],
+ "regla": {
+  "1_equivalente_1pp_y_json98": true,
+  "2_latencia<=1.5s": false
+ },
+ "versiones": {
+  "torch": "2.11.0+cu128",
+  "transformers": "4.51.3",
+  "peft": "0.15.2",
+  "python": "3.13.14"
+ },
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

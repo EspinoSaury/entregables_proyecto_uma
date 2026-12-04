@@ -1,0 +1,10 @@
+{
+ "comando": "python 08_Modelo_oficial_y_datos\\generador_v5_E034\\generador_infonavit_v5.py --entrada 08_Modelo_oficial_y_datos\\datos_v5_s42\\base_sintetica_infonavit_cdmx_2017_2025_v5.csv --salida salida_v5 --guardar_panel 0 --transiciones enoe --etiqueta v5 --semilla 42 --p_paga_rea_base 0.5703 --stayer_frac 0.386 --p_ponerse_roa 0.156",
+ "segundos": [
+  9.1,
+  8.7,
+  9.9
+ ],
+ "mediana_s": 9.1,
+ "pico_memoria_MB": 1197
+}

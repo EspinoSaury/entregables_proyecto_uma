@@ -1,0 +1,13 @@
+{
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "procesador": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.13.14",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.25.1",
+  "hilos_cpu": 10,
+  "dispositivos": [
+    "CPU",
+    "GPU NVIDIA GeForce RTX 5060 Laptop GPU"
+  ],
+  "preprocesamiento": "pysentimiento"
+}

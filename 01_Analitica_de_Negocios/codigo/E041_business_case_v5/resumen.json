@@ -1,0 +1,118 @@
+{
+ "insumos_v5": {
+  "moras_detectadas_prueba": 9143,
+  "TP_anual_universo": 3636.001785185185,
+  "mensualidad": 5214.474882136776,
+  "saldo": 488843.7368333782,
+  "ahorro_focal_vpn": 415730000.0,
+  "casos": 43218
+ },
+ "entregado": {
+  "Pesimista": {
+   "costos": 23783916.28459275,
+   "beneficios": 72191073.91491808,
+   "roi": 2.035289607106612,
+   "roi_anual": 0.24864800314293634,
+   "vpn": 34015983.80126655,
+   "break_even_anios": 2.151883863020588,
+   "tir": 1.2788511398290363
+  },
+  "Base": {
+   "costos": 19819930.237160627,
+   "beneficios": 138938632.52192917,
+   "roi": 6.010046496603276,
+   "roi_anual": 0.47619652861696626,
+   "vpn": 86572137.40810558,
+   "break_even_anios": 1.4463908281262068,
+   "tir": 3.084051468951219
+  },
+  "Optimista": {
+   "costos": 18828933.725302592,
+   "beneficios": 263305903.94525367,
+   "roi": 12.98411125062379,
+   "roi_anual": 0.694833244029859,
+   "vpn": 179234959.38136998,
+   "break_even_anios": 1.203286142388651,
+   "tir": 5.937033992173124
+  }
+ },
+ "v5": {
+  "Pesimista": {
+   "costos": 23783916.28459275,
+   "beneficios": 101856805.43932906,
+   "roi": 3.282591824682465,
+   "roi_anual": 0.3376464358803737,
+   "vpn": 55832395.39530979,
+   "break_even_anios": 1.9362583230630313,
+   "tir": 1.831140476468836
+  },
+  "Base": {
+   "costos": 19819930.237160627,
+   "beneficios": 200225777.5688907,
+   "roi": 9.102244315345013,
+   "roi_anual": 0.5881209449315858,
+   "vpn": 131662007.62955838,
+   "break_even_anios": 1.308802199772544,
+   "tir": 4.246440567488866
+  },
+  "Optimista": {
+   "costos": 18828933.725302592,
+   "beneficios": 391115220.8512697,
+   "roi": 19.77203237088691,
+   "roi_anual": 0.834407418902235,
+   "vpn": 273314965.96846956,
+   "break_even_anios": 1.1395686547117447,
+   "tir": 8.34392141136162
+  }
+ },
+ "valor_anual_plena_operacion": {
+  "entregado": {
+   "Cobranza preservada (ingreso directo)": 17114965,
+   "Ahorro por focalización de la reestructura": 10587061,
+   "Ahorro operativo (evaluación y atención)": 3564550,
+   "Liberación de reservas (margen, no flujo)": 76763589
+  },
+  "v5": {
+   "Cobranza preservada (ingreso directo)": 22751808,
+   "Ahorro por focalización de la reestructura": 20310839,
+   "Ahorro operativo (evaluación y atención)": 2283921,
+   "Liberación de reservas (margen, no flujo)": 95981582
+  }
+ },
+ "base_prevencion_1pct": {
+  "costos": 19819930.237160627,
+  "beneficios": 108080955.26486294,
+  "roi": 4.453145090401008,
+  "roi_anual": 0.40387813668991424,
+  "vpn": 63347038.04702364,
+  "break_even_anios": 1.84675375429688,
+  "tir": 2.184241047761753
+ },
+ "prevencion_minima_vpn0_estres": 0.018647991828301225,
+ "descomposicion_adicional": {
+  "Base sin focalización (A3 no se atribuye al sistema)": {
+   "costos": 19819930.237160627,
+   "beneficios": 112889170.37522465,
+   "roi": 4.695740046731718,
+   "roi_anual": 0.4161525280799947,
+   "vpn": 67593027.60784954,
+   "break_even_anios": 1.4965464223896052
+  },
+  "Base sin focalización, prevención 1%": {
+   "costos": 19819930.237160627,
+   "beneficios": 20744348.071196884,
+   "roi": 0.04664082178771018,
+   "roi_anual": 0.009158851609882612,
+   "vpn": -721941.9746852164,
+   "break_even_anios": 5.34027031137566
+  },
+  "Base sin focalización ni prevención (solo ahorro operativo)": {
+   "costos": 19819930.237160627,
+   "beneficios": 10506034.481860464,
+   "roi": -0.469925758761624,
+   "roi_anual": -0.11922021176215458,
+   "vpn": -8312494.150522411,
+   "break_even_anios": null
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"base": "v5", "stayer_frac": 0.386, "transiciones": "enoe", "p_paga_sin": 0.5703, "escenarios": "Estable,Base,Estr\u00e9s inflacionario", "a4": 1, "cura": 1, "prorroga_actual": 1, "p_regulariza": 0.1, "p_ponerse_roa": 0.1562, "salida": "resultados/E046_p3_con_regularizacion/final"}

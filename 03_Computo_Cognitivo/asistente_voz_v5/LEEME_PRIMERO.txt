@@ -1,0 +1,18 @@
+Asistente de riesgo con voz, modelo oficial v5 (E039). Paquete listo para correr.
+1) Descomprimir en una carpeta, por ejemplo Documentos\asistente_voz_v5
+2) PowerShell en esa carpeta:
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r entregables\cognitivo_voz\requirements_voz.txt
+   streamlit run entregables\cognitivo_voz\app_voz.py
+3) La barra lateral debe decir que usa el modelo v5.
+
+Pruebas sin interfaz (con el mismo entorno activado):
+   python demo_profesor.py
+      Tres mensajes iguales salvo un dato: muestra los datos extraidos del texto y el riesgo
+      que calcula el modelo v5 (4, 58 y 12 de cada 100).
+   python experimentos\E031_chatbot_prescriptivo\pruebas_e031.py
+      Las 19 historias de usuario; la ultima linea debe decir "19/19 historias cumplidas".
+
+El asistente no usa un modelo de lenguaje por API: el texto se interpreta con reglas en espanol
+y toda cifra sale del modelo v5 y de las reglas E031. Detalles: entregables\cognitivo_voz\LEEME.md

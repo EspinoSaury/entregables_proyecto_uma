@@ -1,0 +1,20 @@
+decision,opcion,c1,c2,c3,c4,c5,ponderado_contexto,ponderado_pesos_iguales
+D1 Modelo de riesgo,Regresión logística calibrada,Precisión medida (25%)=5,Interpretabilidad (30%)=5,Costo de cómputo (15%)=5,Integración (15%)=5,Curva de aprendizaje (15%)=5,5.0,5.0
+D1 Modelo de riesgo,"Redes neuronales (MLP, Wide & Deep, stacking)",Precisión medida (25%)=5,Interpretabilidad (30%)=2,Costo de cómputo (15%)=3,Integración (15%)=3,Curva de aprendizaje (15%)=3,3.2,3.2
+D1 Modelo de riesgo,XGBoost,Precisión medida (25%)=5,Interpretabilidad (30%)=3,Costo de cómputo (15%)=4,Integración (15%)=4,Curva de aprendizaje (15%)=4,3.95,4.0
+D1 Modelo de riesgo,AutoML (DataRobot),Precisión medida (25%)=5,Interpretabilidad (30%)=2,Costo de cómputo (15%)=1,Integración (15%)=3,Curva de aprendizaje (15%)=4,3.05,3.0
+D2 Voz a texto,Whisper small local (CPU o GPU),Privacidad (30%)=5,Precisión (25%)=4,Costo (20%)=5,Latencia (10%)=4,Integración (15%)=4,4.5,4.4
+D2 Voz a texto,Whisper base local,Privacidad (30%)=5,Precisión (25%)=3,Costo (20%)=5,Latencia (10%)=5,Integración (15%)=4,4.35,4.4
+D2 Voz a texto,API de transcripción en la nube,Privacidad (30%)=2,Precisión (25%)=5,Costo (20%)=3,Latencia (10%)=3,Integración (15%)=5,3.5,3.6
+D2 Voz a texto,Sin voz (solo texto),Privacidad (30%)=5,Precisión (25%)=2,Costo (20%)=5,Latencia (10%)=5,Integración (15%)=5,4.25,4.4
+D3 Comprensión del mensaje,Reglas de PLN + LLM solo para redactar (actual),Control (no inventa cifras) (30%)=5,Entiende lenguaje coloquial (25%)=3,Costo (15%)=5,Privacidad (15%)=4,Dependencia de terceros (15%)=3,4.05,4.0
+D3 Comprensión del mensaje,Solo reglas de PLN,Control (no inventa cifras) (30%)=5,Entiende lenguaje coloquial (25%)=2,Costo (15%)=5,Privacidad (15%)=5,Dependencia de terceros (15%)=5,4.25,4.4
+D3 Comprensión del mensaje,LLM por API (Groq/Gemini) extrae y responde,Control (no inventa cifras) (30%)=2,Entiende lenguaje coloquial (25%)=5,Costo (15%)=4,Privacidad (15%)=2,Dependencia de terceros (15%)=2,3.05,3.0
+D3 Comprensión del mensaje,"LLM pequeño con LoRA, local",Control (no inventa cifras) (30%)=4,Entiende lenguaje coloquial (25%)=4,Costo (15%)=4,Privacidad (15%)=5,Dependencia de terceros (15%)=5,4.3,4.4
+D4 Texto a voz,gTTS (servicio de Google),Privacidad (35%)=2,Naturalidad de la voz (30%)=4,Costo (15%)=5,Facilidad de instalación (20%)=5,,3.65,4.0
+D4 Texto a voz,Sintetizador local (Piper),Privacidad (35%)=5,Naturalidad de la voz (30%)=4,Costo (15%)=5,Facilidad de instalación (20%)=3,,4.3,4.25
+D4 Texto a voz,Voz del sistema (pyttsx3),Privacidad (35%)=5,Naturalidad de la voz (30%)=2,Costo (15%)=5,Facilidad de instalación (20%)=4,,3.9,4.0
+D5 Interfaz y tablero,Streamlit,Facilidad de uso para el usuario (30%)=4,Costo (20%)=5,Interactividad con el modelo (20%)=5,Esfuerzo del equipo (15%)=4,Comparte con un enlace (15%)=3,4.25,4.2
+D5 Interfaz y tablero,Power BI,Facilidad de uso para el usuario (30%)=4,Costo (20%)=3,Interactividad con el modelo (20%)=2,Esfuerzo del equipo (15%)=4,Comparte con un enlace (15%)=3,3.25,3.2
+D5 Interfaz y tablero,Chat en n8n + Netlify,Facilidad de uso para el usuario (30%)=5,Costo (20%)=4,Interactividad con el modelo (20%)=4,Esfuerzo del equipo (15%)=3,Comparte con un enlace (15%)=5,4.3,4.2
+D5 Interfaz y tablero,Página HTML (artifact),Facilidad de uso para el usuario (30%)=4,Costo (20%)=5,Interactividad con el modelo (20%)=3,Esfuerzo del equipo (15%)=4,Comparte con un enlace (15%)=5,4.15,4.2

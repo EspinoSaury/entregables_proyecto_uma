@@ -1,0 +1,27 @@
+{
+ "universo": 21482,
+ "ya_vencidos_pct": 37.7,
+ "alerta_modelo_pct": 59.0,
+ "A5_con_A3_pct": 62.7,
+ "alerta_modelo_entre_no_vencidos_pct": 34.1,
+ "umbral_score": 0.05989732569123506
+}
+           escenario                                                     politica  creditos_con_A3_pct  cartera_vencida_2030_pct  dVPN_vs_A0_mdp  quita_mdp
+             Estable                                                A2 para todos                  0.0                      22.0           840.1        0.0
+             Estable                                                A3 para todos                100.0                      17.8          -163.8      438.2
+             Estable               Solo el modelo: A3 a quien alerta, A2 al resto                 59.0                      19.1            27.7      438.2
+             Estable                 Solo la regla: A3 a vulnerables, A2 al resto                 53.3                      19.5            62.2      438.2
+             Estable A5: A3 a vulnerables o a quien alerta el modelo, A2 al resto                 62.7                      18.9            12.4      438.2
+             Estable                                               A0 sin cambios                  0.0                      27.3             0.0        0.0
+                Base                                                A2 para todos                  0.0                      21.8           766.9        0.0
+                Base                                                A3 para todos                100.0                      17.6          -205.3      382.4
+                Base               Solo el modelo: A3 a quien alerta, A2 al resto                 59.0                      19.0           -14.0      382.4
+                Base                 Solo la regla: A3 a vulnerables, A2 al resto                 53.3                      19.3            21.4      382.4
+                Base A5: A3 a vulnerables o a quien alerta el modelo, A2 al resto                 62.7                      18.8           -29.4      382.4
+                Base                                               A0 sin cambios                  0.0                      27.0             0.0        0.0
+Estrés inflacionario                                                A2 para todos                  0.0                      21.4           332.9        0.0
+Estrés inflacionario                                                A3 para todos                100.0                      17.3          -560.0      280.8
+Estrés inflacionario               Solo el modelo: A3 a quien alerta, A2 al resto                 59.0                      18.6          -374.2      280.8
+Estrés inflacionario                 Solo la regla: A3 a vulnerables, A2 al resto                 53.3                      19.0          -339.0      280.8
+Estrés inflacionario A5: A3 a vulnerables o a quien alerta el modelo, A2 al resto                 62.7                      18.5          -389.5      280.8
+Estrés inflacionario                                               A0 sin cambios                  0.0                      26.4             0.0        0.0

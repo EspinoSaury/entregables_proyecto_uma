@@ -1,0 +1,36 @@
+{
+ "Nacional 18-66": {
+  "n_perdida": 1418,
+  "primer_trimestre_fuera": {
+   "Trabaja sin IMSS (informal)": 59.4,
+   "Busca trabajo (desocupado)": 12.6,
+   "No busca trabajo (fuera de la fuerza laboral)": 28.0
+  },
+  "trabaja_primer_trimestre_pct": 59.4,
+  "n_tres_trimestres": 352,
+  "tercer_trimestre_fuera": {
+   "Volvió al empleo formal": 35.7,
+   "Trabaja sin IMSS (informal)": 35.6,
+   "Busca trabajo (desocupado)": 5.2,
+   "No busca trabajo (fuera de la fuerza laboral)": 23.6
+  },
+  "trabaja_tercer_trimestre_pct": 71.3
+ },
+ "Perfil acreditado 30-59": {
+  "n_perdida": 780,
+  "primer_trimestre_fuera": {
+   "Trabaja sin IMSS (informal)": 62.5,
+   "Busca trabajo (desocupado)": 11.5,
+   "No busca trabajo (fuera de la fuerza laboral)": 26.0
+  },
+  "trabaja_primer_trimestre_pct": 62.5,
+  "n_tres_trimestres": 221,
+  "tercer_trimestre_fuera": {
+   "Volvió al empleo formal": 40.7,
+   "Trabaja sin IMSS (informal)": 37.7,
+   "Busca trabajo (desocupado)": 2.8,
+   "No busca trabajo (fuera de la fuerza laboral)": 18.8
+  },
+  "trabaja_tercer_trimestre_pct": 78.4
+ }
+}

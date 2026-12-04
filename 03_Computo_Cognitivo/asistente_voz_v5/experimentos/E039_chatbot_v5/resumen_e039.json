@@ -1,0 +1,28 @@
+{
+ "datos": "v5 s42",
+ "sha_datos": "ac74f76db1ec",
+ "artefactos_sha": "d8aea072e249",
+ "fotos_prueba": 73751,
+ "eventos_prueba": 11157,
+ "AUC": 0.8844864601581321,
+ "alertas": 0.2710064948271888,
+ "sensibilidad": 0.8194855247826477,
+ "umbral": 0.059897325691235036,
+ "calibracion_mae_deciles": 0.006748900157505587,
+ "perfiles": {
+  "P1 con empleo": 0.0632582322357019,
+  "P2 sin empleo (6 meses)": 0.6986027944111777,
+  "P3 sin atrasos": 0.0632582322357019,
+  "P4 2 atrasos": 0.11504424778761062,
+  "P5 sin empleo 3 meses": 0.6986027944111777,
+  "P6 sin empleo 18 meses": 0.7940298507462686
+ },
+ "pruebas_e031": "19/19 historias cumplidas; reglas puntuales OK",
+ "regla": {
+  "1_equivalencia": 1.0,
+  "2_pruebas_E031": true,
+  "3_coherencia": true,
+  "4_calibracion": 1.0
+ },
+ "cumple": true
+}

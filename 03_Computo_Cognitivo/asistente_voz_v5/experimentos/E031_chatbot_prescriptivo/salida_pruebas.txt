@@ -1,0 +1,223 @@
+====================================================================================================
+✅ H1 Persona de 60+ sin empleo, crédito VSM antiguo
+Mensaje: Soy del Infonavit, tengo 63 años, me despidieron hace 5 meses, mi crédito es del 2012 en salarios mínimos, ganaba 12 mil y pago 3,500, debo 1 mensualidad
+Datos: {'edad': 63, 'anio_credito': 2012, 'ingreso_mensual': 12000.0, 'mensualidad': 3500.0, 'situacion_laboral': 'Sin empleo formal', 'meses_sin_empleo': 5, 'mensualidades_atrasadas': 1, 'tipo_credito': 'En veces salario mínimo (VSM)', 'institucion': 'Infonavit'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** No puedo calcular su riesgo con confianza: su crédito es de 2012 y el modelo solo conoce créditos otorgados de 2017 a 2025, con otras reglas. **Aun así, las opciones de abajo sí aplican a su caso.**
+
+**Lo que le corresponde:**
+- **Prórroga por pérdida de empleo** (✅ Existe hoy). Mientras no tenga empleo formal, puede pedir que **no se le cobre** hasta 12 meses por cada vez que lo pierda (24 en total), sin intereses ordinarios (Ley del Infonavit, art. 41). Pregunte también por el **Fondo de Protección de Pagos**.
+- **Pasar su crédito de salarios mínimos a pesos** (✅ Existe hoy). Con *Responsabilidad Compartida* su deuda deja de crecer con el salario mínimo y la mensualidad se vuelve predecible.
+- **Solución Integral** (✅ Existe hoy). Si ya pagó **2.7 veces o más** lo que le prestaron, su crédito puede darse por liquidado. Si no, y tiene 0 o 1 atraso, aplica una reestructura automática; con 2 o más atrasos, se atiende por cobranza social.
+- **Reestructura según su ingreso** (💡 Propuesta del proyecto). Tasa de 5.14% según su ingreso, plazo hasta 30 años y una mensualidad que **no pase de 20% de su ingreso** (con su último sueldo, unos **$2,400** al mes; mientras no tenga empleo formal, aplica la prórroga), recalculada cada año. 
+- **Posible condonación parcial** (💡 Propuesta del proyecto). Por su situación (tiene 60 años o más, no tiene empleo formal) podría calificar. Se condona solo lo que no alcance a pagar con el 20% de su ingreso: unos **$279,614** en el plazo. Si debe más que eso, se perdona la diferencia.
+- **Prórroga automática** (💡 Propuesta del proyecto). La prórroga se aplicaría sin que tenga que pedirla cada vez que pierda el empleo formal.
+
+👉 **Si me dice cuánto debe aproximadamente** (por ejemplo, "debo 600 mil"), le digo si calificaría a condonación y cuánto.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx. Pida específicamente: prórroga por pérdida de empleo, pasar su crédito de salarios mínimos a pesos, solución integral. Lleve identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Con sus datos no puedo calcular su riesgo con confianza, pero sí hay opciones para usted. Hoy puede pedir: prórroga por pérdida de empleo, pasar su crédito de salarios mínimos a pesos y solución integral. Con nuestra propuesta, su mensualidad no pasaría de 2,400 pesos. Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta. Los trámites son gratuitos: no le pague a ningún gestor. Esto es una orientación, no una decisión.
+====================================================================================================
+✅ H1b La misma persona dice cuánto debe → monto de condonación
+Mensaje: Soy del Infonavit, tengo 63 años, me despidieron hace 5 meses, mi crédito es del 2012 en salarios mínimos, ganaba 12 mil y pago 3,500, debo 1 mensualidad. Debo como 600 mil
+Datos: {'edad': 63, 'anio_credito': 2012, 'ingreso_mensual': 12000.0, 'mensualidad': 3500.0, 'situacion_laboral': 'Sin empleo formal', 'meses_sin_empleo': 5, 'mensualidades_atrasadas': 1, 'tipo_credito': 'En veces salario mínimo (VSM)', 'institucion': 'Infonavit', 'saldo': 600000}
+----------------------------------------------------------------------------------------------------
+**Su situación.** No puedo calcular su riesgo con confianza: su crédito es de 2012 y el modelo solo conoce créditos otorgados de 2017 a 2025, con otras reglas. **Aun así, las opciones de abajo sí aplican a su caso.**
+
+**Lo que le corresponde:**
+- **Prórroga por pérdida de empleo** (✅ Existe hoy). Mientras no tenga empleo formal, puede pedir que **no se le cobre** hasta 12 meses por cada vez que lo pierda (24 en total), sin intereses ordinarios (Ley del Infonavit, art. 41). Pregunte también por el **Fondo de Protección de Pagos**.
+- **Pasar su crédito de salarios mínimos a pesos** (✅ Existe hoy). Con *Responsabilidad Compartida* su deuda deja de crecer con el salario mínimo y la mensualidad se vuelve predecible.
+- **Solución Integral** (✅ Existe hoy). Si ya pagó **2.7 veces o más** lo que le prestaron, su crédito puede darse por liquidado. Si no, y tiene 0 o 1 atraso, aplica una reestructura automática; con 2 o más atrasos, se atiende por cobranza social.
+- **Reestructura según su ingreso** (💡 Propuesta del proyecto). Tasa de 5.14% según su ingreso, plazo hasta 30 años y una mensualidad que **no pase de 20% de su ingreso** (con su último sueldo, unos **$2,400** al mes; mientras no tenga empleo formal, aplica la prórroga), recalculada cada año. 
+- **Condonación parcial** (💡 Propuesta del proyecto). Con el tope de 20% puede pagar, en el plazo que le queda, unos **$279,614**. Como debe **$600,000**, se le **condonarían unos $320,386** (53% de su deuda) y el resto lo paga con el tope.
+- **Prórroga automática** (💡 Propuesta del proyecto). La prórroga se aplicaría sin que tenga que pedirla cada vez que pierda el empleo formal.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx. Pida específicamente: prórroga por pérdida de empleo, pasar su crédito de salarios mínimos a pesos, solución integral. Lleve identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Con sus datos no puedo calcular su riesgo con confianza, pero sí hay opciones para usted. Hoy puede pedir: prórroga por pérdida de empleo, pasar su crédito de salarios mínimos a pesos y solución integral. Con nuestra propuesta, se le condonarían unos 320,386 pesos. Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta. Los trámites son gratuitos: no le pague a ningún gestor. Esto es una orientación, no una decisión.
+====================================================================================================
+✅ H2 Tres o más atrasos: ya NO se le manda solo con un asesor
+Mensaje: Infonavit. Tengo 45 años, no tengo trabajo, debo 4 mensualidades, crédito del 2016, gano 9 mil y pago 2,800
+Datos: {'edad': 45, 'anio_credito': 2016, 'ingreso_mensual': 9000.0, 'mensualidad': 2800.0, 'situacion_laboral': 'Sin empleo formal', 'mensualidades_atrasadas': 4, 'institucion': 'Infonavit'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** Con 4 mensualidades atrasadas su crédito ya está en **cartera vencida**. El modelo no calcula una probabilidad en ese caso (estima el riesgo de llegar a ese punto), pero **sí hay opciones** para usted.
+
+**Lo que le corresponde:**
+- **Prórroga por pérdida de empleo** (✅ Existe hoy). Mientras no tenga empleo formal, puede pedir que **no se le cobre** hasta 12 meses por cada vez que lo pierda (24 en total), sin intereses ordinarios (Ley del Infonavit, art. 41). Pregunte también por el **Fondo de Protección de Pagos**.
+- **Solución Integral** (✅ Existe hoy). Si ya pagó **2.7 veces o más** lo que le prestaron, su crédito puede darse por liquidado. Si no, y tiene 0 o 1 atraso, aplica una reestructura automática; con 2 o más atrasos, se atiende por cobranza social.
+- **Reestructura según su ingreso** (💡 Propuesta del proyecto). Tasa de 3.69% según su ingreso, plazo hasta 30 años y una mensualidad que **no pase de 20% de su ingreso** (con su último sueldo, unos **$1,800** al mes; mientras no tenga empleo formal, aplica la prórroga), recalculada cada año. Aplicaría aunque ya tenga 3 o más atrasos: en lugar de mandarlo a cobranza, se reestructura.
+- **Posible condonación parcial** (💡 Propuesta del proyecto). Por su situación (gana hasta 2.6 UMA ($9,272 al mes), no tiene empleo formal) podría calificar. Se condona solo lo que no alcance a pagar con el 20% de su ingreso: unos **$289,045** en el plazo. Si debe más que eso, se perdona la diferencia.
+- **Prórroga automática** (💡 Propuesta del proyecto). La prórroga se aplicaría sin que tenga que pedirla cada vez que pierda el empleo formal.
+
+👉 **Si me dice cuánto debe aproximadamente** (por ejemplo, "debo 600 mil"), le digo si calificaría a condonación y cuánto.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx. Pida específicamente: prórroga por pérdida de empleo, solución integral. Lleve identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Su crédito ya está en cartera vencida, pero sí hay opciones para usted. Hoy puede pedir: prórroga por pérdida de empleo y solución integral. Con nuestra propuesta, su mensualidad no pasaría de 1,800 pesos. Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta. Los trámites son gratuitos: no le pague a ningún gestor. Esto es una orientación, no una decisión.
+====================================================================================================
+✅ H3 Empleo formal, crédito NECP 2023: no entra a SI/A3, solo riesgo y lo que existe
+Mensaje: Mi crédito Infonavit es del 2023 con pago fijo, tengo 35 años, sigo trabajando y me descuentan por nómina, gano 20 mil y pago 4 mil, estoy al corriente
+Datos: {'edad': 35, 'anio_credito': 2023, 'ingreso_mensual': 20000.0, 'mensualidad': 4000.0, 'situacion_laboral': 'Con empleo formal', 'mensualidades_atrasadas': 0, 'tipo_credito': 'En pesos, pago fijo', 'institucion': 'Infonavit'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** Su riesgo es **bajo**: de cada 100 personas con una situación como la suya, alrededor de 3 llegarían a deber 3 mensualidades en el próximo año. Confianza de la estimación: alta.
+
+**Lo que le corresponde:**
+- Con su situación actual no se identifica un apoyo especial: mantenga sus pagos al corriente.
+
+**¿Quiere otro apoyo? Este es el perfil que necesitaría:**
+- La reestructura según el ingreso, el tope de 20%, la condonación parcial y Solución Integral son para **créditos otorgados antes de mayo de 2021**. Su crédito es posterior, así que lo que aplica es la prórroga si pierde el empleo.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx.
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Su riesgo es bajo. De cada cien personas como usted, alrededor de 3 se atrasarían tres mensualidades el próximo año. Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta. Los trámites son gratuitos: no le pague a ningún gestor. Esto es una orientación, no una decisión.
+====================================================================================================
+✅ H4 Sin decir institución → pregunta primero
+Mensaje: Tengo 52 años, me despidieron, debo 2 mensualidades, gano 14 mil y pago 4,800
+Datos: {'edad': 52, 'ingreso_mensual': 14000.0, 'mensualidad': 4800.0, 'situacion_laboral': 'Sin empleo formal', 'mensualidades_atrasadas': 2}
+----------------------------------------------------------------------------------------------------
+Para orientarle bien, primero dígame: **¿su crédito es del Infonavit, del Fovissste, del INVI o de un banco?**
+------------------------------ Hablado: ¿Su crédito es del Infonavit, del Fovissste, del INVI o de un banco?
+====================================================================================================
+✅ H5 Fovissste → orientación honesta y contacto oficial
+Mensaje: Mi crédito es del Fovissste, tengo 58 años y gano 15 mil
+Datos: {'edad': 58, 'ingreso_mensual': 15000.0, 'institucion': 'Fovissste'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** Para créditos del Fovissste todavía no tengo un modelo que estime su riesgo en esta versión.
+
+**Lo que le corresponde revisar:**
+- Si su crédito está en UMA o salarios mínimos, pregunte si puede **pasarlo a pesos** y si califica a la **reestructura o condonación** de créditos impagables.
+- Si no tiene empleo formal o gana poco, dígalo: esos son los casos que se atienden primero.
+
+**Qué hacer hoy:** **Fovissste:** 800 368 4783 (sin costo). Oficinas: Miguel Noreña 28, colonia San José Insurgentes, Benito Juárez, CDMX. En línea: fovissste.gob.mx. Lleve una identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Para créditos del Fovissste todavía no puedo calcular su riesgo, pero puede pedir orientación. Llame al Fovissste, ochocientos, trescientos sesenta y ocho, cuarenta y siete, ochenta y tres. Los trámites son gratuitos: no le pague a ningún gestor.
+====================================================================================================
+✅ H6 INVI → contacto oficial y aviso de fraude
+Mensaje: Tengo un crédito del INVI y no puedo pagar
+Datos: {'institucion': 'INVI'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** Para créditos del INVI todavía no tengo un modelo que estime su riesgo en esta versión; no hay datos públicos suficientes para construirlo.
+
+**Lo que le corresponde revisar:**
+- Pregunte por los apoyos para acreditados con dificultades de pago y por la **reestructura de su crédito**.
+- Si no tiene empleo formal o gana poco, dígalo: esos son los casos que se atienden primero.
+
+**Qué hacer hoy:** **INVI:** Canela 660, colonia Granjas México, Iztacalco, CDMX. En línea: invi.cdmx.gob.mx. Si no sabe a dónde acudir, Locatel: 55 5658 1111. Lleve una identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Para créditos del INVI todavía no puedo calcular su riesgo, pero puede pedir orientación. Llame a Locatel, cincuenta y cinco, cincuenta y seis, cincuenta y ocho, once, once. Los trámites son gratuitos: no le pague a ningún gestor.
+====================================================================================================
+✅ H7 Banco → no aplica
+Mensaje: Mi hipoteca es con el banco, gano 30 mil
+Datos: {'ingreso_mensual': 30000.0, 'institucion': 'Otro'}
+----------------------------------------------------------------------------------------------------
+Esta herramienta es para créditos del **Infonavit**, el **Fovissste** y el **INVI**, que son los indexados a salarios mínimos o UMA. Si su crédito es con un banco, acuda a su banco o, si tiene una queja, a la **Condusef**.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Esta herramienta es para créditos del Infonavit, el Fovissste y el INVI. Si su crédito es con un banco, acuda a su banco o a la Condusef.
+====================================================================================================
+✅ H8 Crédito de 2014 (fuera del modelo) → sin probabilidad, pero CON opciones
+Mensaje: Infonavit, tengo 52 años, me despidieron hace 4 meses, debo 2 mensualidades, mi crédito es del 2014 en salarios mínimos, ganaba 14 mil y pago 4,800
+Datos: {'edad': 52, 'anio_credito': 2014, 'ingreso_mensual': 14000.0, 'mensualidad': 4800.0, 'situacion_laboral': 'Sin empleo formal', 'meses_sin_empleo': 4, 'mensualidades_atrasadas': 2, 'tipo_credito': 'En veces salario mínimo (VSM)', 'institucion': 'Infonavit'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** No puedo calcular su riesgo con confianza: su crédito es de 2014 y el modelo solo conoce créditos otorgados de 2017 a 2025, con otras reglas. **Aun así, las opciones de abajo sí aplican a su caso.**
+
+**Lo que le corresponde:**
+- **Prórroga por pérdida de empleo** (✅ Existe hoy). Mientras no tenga empleo formal, puede pedir que **no se le cobre** hasta 12 meses por cada vez que lo pierda (24 en total), sin intereses ordinarios (Ley del Infonavit, art. 41). Pregunte también por el **Fondo de Protección de Pagos**.
+- **Pasar su crédito de salarios mínimos a pesos** (✅ Existe hoy). Con *Responsabilidad Compartida* su deuda deja de crecer con el salario mínimo y la mensualidad se vuelve predecible.
+- **Solución Integral** (✅ Existe hoy). Si ya pagó **2.7 veces o más** lo que le prestaron, su crédito puede darse por liquidado. Si no, y tiene 0 o 1 atraso, aplica una reestructura automática; con 2 o más atrasos, se atiende por cobranza social.
+- **Reestructura según su ingreso** (💡 Propuesta del proyecto). Tasa de 6.20% según su ingreso, plazo hasta 30 años y una mensualidad que **no pase de 20% de su ingreso** (con su último sueldo, unos **$2,800** al mes; mientras no tenga empleo formal, aplica la prórroga), recalculada cada año. 
+- **Posible condonación parcial** (💡 Propuesta del proyecto). Por su situación (no tiene empleo formal) podría calificar. Se condona solo lo que no alcance a pagar con el 20% de su ingreso: unos **$329,455** en el plazo. Si debe más que eso, se perdona la diferencia.
+- **Prórroga automática** (💡 Propuesta del proyecto). La prórroga se aplicaría sin que tenga que pedirla cada vez que pierda el empleo formal.
+
+👉 **Si me dice cuánto debe aproximadamente** (por ejemplo, "debo 600 mil"), le digo si calificaría a condonación y cuánto.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx. Pida específicamente: prórroga por pérdida de empleo, pasar su crédito de salarios mínimos a pesos, solución integral. Lleve identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Con sus datos no puedo calcular su riesgo con confianza, pero sí hay opciones para usted. Hoy puede pedir: prórroga por pérdida de empleo, pasar su crédito de salarios mínimos a pesos y solución integral. Con nuestra propuesta, su mensualidad no pasaría de 2,800 pesos. Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta. Los trámites son gratuitos: no le pague a ningún gestor. Esto es una orientación, no una decisión.
+====================================================================================================
+✅ H9 Persona sin perfil de condonación ve qué necesitaría
+Mensaje: Infonavit, tengo 40 años, sigo trabajando y me descuentan por nómina, gano 25 mil y pago 5 mil, crédito del 2018 en pesos que sube cada año, al corriente
+Datos: {'edad': 40, 'anio_credito': 2018, 'ingreso_mensual': 25000.0, 'mensualidad': 5000.0, 'situacion_laboral': 'Con empleo formal', 'mensualidades_atrasadas': 0, 'tipo_credito': 'En pesos, mensualidad creciente', 'institucion': 'Infonavit'}
+----------------------------------------------------------------------------------------------------
+**Su situación.** Su riesgo es **en vigilancia**: de cada 100 personas con una situación como la suya, alrededor de 5 llegarían a deber 3 mensualidades en el próximo año. Confianza de la estimación: baja.
+
+**Lo que le corresponde:**
+- **Solución Integral** (✅ Existe hoy). Si ya pagó **2.7 veces o más** lo que le prestaron, su crédito puede darse por liquidado. Si no, y tiene 0 o 1 atraso, aplica una reestructura automática; con 2 o más atrasos, se atiende por cobranza social.
+- **Reestructura según su ingreso** (💡 Propuesta del proyecto). Tasa de 10.45% según su ingreso, plazo hasta 30 años y una mensualidad que **no pase de 25% de su ingreso** (hoy serían unos **$6,250** al mes), recalculada cada año. 
+
+**¿Quiere otro apoyo? Este es el perfil que necesitaría:**
+- **Prórroga por pérdida de empleo:** solo aplica si llega a perder el empleo formal. Si pasa, llame de inmediato.
+- **Pasar su crédito de salarios mínimos a pesos:** requiere crédito en veces salario mínimo (VSM).
+- **Tope de 20% del ingreso:** requiere ser vulnerable: ganar hasta 2.6 UMA ($9,272 al mes), tener 60 años o más, o no tener empleo formal.
+- **Condonación parcial:** requiere ser vulnerable: ganar hasta 2.6 UMA ($9,272 al mes), tener 60 años o más, o no tener empleo formal.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx. Pida específicamente: solución integral. Lleve identificación oficial y su número de crédito (no me los dé a mí).
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Su riesgo es en vigilancia. De cada cien personas como usted, alrededor de 5 se atrasarían tres mensualidades el próximo año. Hoy puede pedir: solución integral. Con nuestra propuesta, su mensualidad no pasaría de 6,250 pesos. Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta. Los trámites son gratuitos: no le pague a ningún gestor. Esto es una orientación, no una decisión.
+====================================================================================================
+✅ H10 «¿Qué necesito para que me condonen?» → requisitos con ✔/✖/❔ según sus datos
+Mensaje: ¿Qué necesito para que me condonen parte del crédito? Tengo 62 años y mi crédito es del 2015
+Datos: {'edad': 62, 'anio_credito': 2015}
+----------------------------------------------------------------------------------------------------
+_(Le respondo con las reglas del Infonavit; si su crédito es de otra institución, dígamelo.)_
+
+**Perfil que se necesita para condonación parcial** (✔️ ya lo cumple con lo que me dijo · ✖️ no lo cumple · ❔ me falta el dato):
+- **Condonación parcial** (💡 Propuesta del proyecto): ✔️ crédito otorgado antes de mayo de 2021; ✔️ ser vulnerable: ganar hasta 2.6 UMA ($9,272 al mes), tener 60 años o más, o no tener empleo formal; ❔ deber más de lo que alcanza a pagar con el 20% de su ingreso en el plazo que le queda (dígame cuánto gana y cuánto debe)
+
+Si me cuenta los datos que faltan (❔), le digo si califica.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx.
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Para condonación parcial necesita: crédito otorgado antes de mayo de 2021; ser vulnerable: ganar hasta 2.6 UMA (9,272 pesos al mes), tener 60 años o más, o no tener empleo formal; deber más de lo que alcanza a pagar con el 20% de su ingreso en el plazo que le queda (dígame cuánto gana y cuánto debe). Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta.
+====================================================================================================
+✅ H11 «¿Cuáles son los requisitos?» → perfil de todos los apoyos
+Mensaje: Soy del Infonavit, ¿cuáles son los requisitos de cada apoyo?
+Datos: {'institucion': 'Infonavit'}
+----------------------------------------------------------------------------------------------------
+**Perfil que se necesita para cada apoyo** (✔️ ya lo cumple con lo que me dijo · ✖️ no lo cumple · ❔ me falta el dato):
+- **Prórroga por pérdida de empleo** (✅ Existe hoy): ✔️ crédito del Infonavit; ❔ haber perdido el empleo formal (que ya no le descuenten por nómina)
+- **Pasar su crédito de salarios mínimos a pesos** (✅ Existe hoy): ❔ crédito en veces salario mínimo (VSM)
+- **Solución Integral (liquidación)** (✅ Existe hoy): ❔ crédito otorgado antes de mayo de 2021; ❔ haber pagado 2.7 veces o más lo que le prestaron (consúltelo en Mi Cuenta Infonavit)
+- **Solución Integral (reestructura automática)** (✅ Existe hoy): ❔ crédito otorgado antes de mayo de 2021; ❔ estar al corriente o con 1 atraso como máximo
+- **Reestructura según su ingreso** (💡 Propuesta del proyecto): ❔ crédito otorgado antes de mayo de 2021 (incluso con 3 o más atrasos); ❔ decir cuánto gana
+- **Tope de 20% del ingreso** (💡 Propuesta del proyecto): ❔ crédito otorgado antes de mayo de 2021; ❔ ser vulnerable: ganar hasta 2.6 UMA ($9,272 al mes), tener 60 años o más, o no tener empleo formal
+- **Condonación parcial** (💡 Propuesta del proyecto): ❔ crédito otorgado antes de mayo de 2021; ❔ ser vulnerable: ganar hasta 2.6 UMA ($9,272 al mes), tener 60 años o más, o no tener empleo formal; ❔ deber más de lo que alcanza a pagar con el 20% de su ingreso en el plazo que le queda (dígame cuánto gana y cuánto debe)
+
+Si me cuenta los datos que faltan (❔), le digo si califica.
+
+**Qué hacer hoy:** **Infonatel:** 55 9171 5050 (CDMX) o 800 008 3900 (sin costo), de lunes a viernes de 7:30 a 21:00 y fines de semana de 9:00 a 15:00. En línea: *Mi Cuenta Infonavit* en portalmx.infonavit.org.mx.
+
+🔒 **Cuidado con los fraudes:** los trámites del Infonavit, el Fovissste y el INVI son **gratuitos** y se hacen solo por sus canales oficiales. Nadie puede cobrarle por "gestionar" una reestructura o una condonación, y nunca dé su contraseña.
+
+_Esto es una orientación, no una decisión: cada caso lo revisa una persona de la institución. Prototipo académico con datos sintéticos._
+------------------------------ Hablado: Para prórroga por pérdida de empleo necesita: crédito del Infonavit; haber perdido el empleo formal (que ya no le descuenten por nómina). Para pasar su crédito de salarios mínimos a pesos necesita: crédito en veces salario mínimo (VSM). Para solución integral (liquidación) necesita: crédito otorgado antes de mayo de 2021; haber pagado 2.7 veces o más lo que le prestaron (consúltelo en Mi Cuenta Infonavit). Llame a Infonatel, cincuenta y cinco, noventa y uno, setenta y uno, cincuenta, cincuenta.
+====================================================================================================
+12/12 historias cumplidas; reglas puntuales OK

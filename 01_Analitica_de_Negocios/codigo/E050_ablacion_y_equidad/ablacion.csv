@@ -1,0 +1,7 @@
+variante,mean,min,max
+Modelo oficial (todas las variables),0.8845,0.8845,0.8845
+Sin mensualidades vencidas,0.88,0.88,0.88
+Sin meses sin empleo (racha),0.8844,0.8844,0.8844
+Sin atrasos ni meses sin empleo,0.8792,0.8792,0.8792
+"Sin atrasos, meses sin empleo ni situación laboral",0.6205,0.6205,0.6205
+Regla «sin empleo formal» (0/1),0.8527,0.8527,0.8527

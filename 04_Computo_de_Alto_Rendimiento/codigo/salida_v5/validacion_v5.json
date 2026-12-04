@@ -1,0 +1,40 @@
+{
+ "semilla": 42,
+ "efectos_originacion": 1,
+ "ingreso_lognormal": 1,
+ "mult_salida": 1.0,
+ "mult_regreso": 1.0,
+ "mult_paga_rea": 1.0,
+ "vencidos_pct": 23.52,
+ "imor_saldo_pct": 21.29,
+ "mora_roa_pct": 6.37,
+ "mora_rea_pct": 63.99,
+ "saldo_rea_pct": 26.57,
+ "vsm_convertidos_pct": 91.4,
+ "liquidados": 1782,
+ "prorroga_dic2020_pct": 6.48,
+ "fotos_filas": 141640,
+ "vence_12m_pct": 14.45,
+ "lognormal": {
+  "mu": 2.7450906714203995,
+  "sigma": 0.9654924480029978,
+  "mediana_uma": 15.566025261820437
+ },
+ "mora_roa_saldo_pct": 5.17,
+ "mora_rea_saldo_pct": 65.72,
+ "transiciones": "enoe",
+ "p_paga_rea_base": 0.5703,
+ "p_omite_roa_base": 0.004,
+ "creditos_rea_pct": 29.7,
+ "imor_anual": {
+  "2017": 0.83,
+  "2018": 5.04,
+  "2019": 8.56,
+  "2020": 12.81,
+  "2021": 20.04,
+  "2022": 22.31,
+  "2023": 22.48,
+  "2024": 22.43,
+  "2025": 21.84
+ }
+}
